@@ -1,0 +1,32 @@
+# Deletes book-feedback comments (giscus → Discussions) that contain blocked
+# words, seconds after they are posted or edited. See
+# .github/scripts/moderate-comment.mjs and the lists in .github/moderation/.
+name: Comment filter
+
+on:
+  discussion_comment:
+    types: [created, edited]
+
+permissions:
+  discussions: write
+  contents: read
+
+concurrency:
+  group: comment-filter-${{ github.event.comment.id }}
+  cancel-in-progress: false
+
+jobs:
+  filter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the comment against the word lists
+        run: node .github/scripts/moderate-comment.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

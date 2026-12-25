@@ -1,0 +1,6 @@
+# Innocent words that happen to contain a blocked stem. Removed from the text
+# before the stem check. Lowercase, one per line.
+scunthorpe
+penistone
+shiitake
+shitake

@@ -1,0 +1,24 @@
+# Matched ANYWHERE inside a word, after normalising look-alikes (f*ck, sh1t,
+# fuuuck). Only put words here that never occur inside an innocent word.
+# Lowercase, one per line. Short or ambiguous words go in blocked-words.txt.
+fuck
+fck
+shit
+cunt
+bitch
+bastard
+asshole
+arsehole
+dickhead
+motherf
+whore
+slut
+wank
+twat
+bollock
+jizz
+faggot
+nigger
+nigga
+piss
+porn
