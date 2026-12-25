@@ -1,0 +1,10 @@
+{
+  "label": "Mathematics",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics books in the CatoBigato Ontario Curriculum library."
+  }
+}

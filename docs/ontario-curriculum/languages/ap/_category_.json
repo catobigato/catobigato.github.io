@@ -1,0 +1,10 @@
+{
+  "label": "AP",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "World Languages \u2014 AP level."
+  }
+}

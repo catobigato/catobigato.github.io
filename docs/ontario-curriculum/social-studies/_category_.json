@@ -1,0 +1,10 @@
+{
+  "label": "Social Studies",
+  "position": 11,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Social Studies books in the CatoBigato Ontario Curriculum library."
+  }
+}

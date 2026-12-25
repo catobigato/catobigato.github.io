@@ -1,0 +1,10 @@
+{
+  "label": "Arts",
+  "position": 13,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Arts books in the CatoBigato Ontario Curriculum library."
+  }
+}

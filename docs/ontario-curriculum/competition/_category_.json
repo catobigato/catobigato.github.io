@@ -1,0 +1,10 @@
+{
+  "label": "Competition",
+  "position": 17,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Competition books in the CatoBigato Ontario Curriculum library."
+  }
+}

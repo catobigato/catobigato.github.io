@@ -1,0 +1,10 @@
+{
+  "label": "Business",
+  "position": 12,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Business books in the CatoBigato Ontario Curriculum library."
+  }
+}

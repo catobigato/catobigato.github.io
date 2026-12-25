@@ -1,0 +1,10 @@
+{
+  "label": "World Languages",
+  "position": 9,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "World Languages books in the CatoBigato Ontario Curriculum library."
+  }
+}

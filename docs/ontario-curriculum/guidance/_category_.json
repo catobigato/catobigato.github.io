@@ -1,0 +1,10 @@
+{
+  "label": "Guidance",
+  "position": 15,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Guidance books in the CatoBigato Ontario Curriculum library."
+  }
+}

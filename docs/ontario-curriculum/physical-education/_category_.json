@@ -1,0 +1,10 @@
+{
+  "label": "Physical Education",
+  "position": 14,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Physical Education books in the CatoBigato Ontario Curriculum library."
+  }
+}

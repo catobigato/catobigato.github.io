@@ -1,0 +1,73 @@
+/**
+ * CatoBigato Books theme — warm cream + orange, to echo the learning app.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  --ifm-color-primary: #d9641e;
+  --ifm-color-primary-dark: #c35a1b;
+  --ifm-color-primary-darker: #b85519;
+  --ifm-color-primary-darkest: #974615;
+  --ifm-color-primary-light: #e07638;
+  --ifm-color-primary-lighter: #e37f44;
+  --ifm-color-primary-lightest: #ea9a6a;
+
+  --ifm-background-color: #faf6ef;
+  --ifm-background-surface-color: #fffdf8;
+  --ifm-font-family-base: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ifm-heading-font-weight: 800;
+  --ifm-navbar-background-color: #fffdf8;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(217, 100, 30, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #ef9a5e;
+  --ifm-color-primary-dark: #ec8842;
+  --ifm-color-primary-darker: #ea7f34;
+  --ifm-color-primary-darkest: #d1641a;
+  --ifm-color-primary-light: #f2ac7a;
+  --ifm-color-primary-lighter: #f4b588;
+  --ifm-color-primary-lightest: #f8d0b3;
+
+  --ifm-background-color: #1c1813;
+  --ifm-background-surface-color: #262019;
+  --docusaurus-highlighted-code-line-bg: rgba(239, 154, 94, 0.15);
+}
+
+/* Book metadata chips at the top of each book page. */
+.book-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.25rem 0 1.25rem;
+}
+.book-meta .chip {
+  background: var(--ifm-color-emphasis-100);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ifm-color-emphasis-800);
+}
+.book-meta .chip.level {
+  background: rgba(217, 100, 30, 0.12);
+  border-color: rgba(217, 100, 30, 0.3);
+  color: var(--ifm-color-primary-darkest);
+}
+[data-theme='dark'] .book-meta .chip.level {
+  color: var(--ifm-color-primary-lightest);
+}
+
+/* Big call-to-action buttons for Read / Download / Course. */
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.75rem;
+}
+.book-actions a {
+  text-decoration: none;
+  font-weight: 700;
+}

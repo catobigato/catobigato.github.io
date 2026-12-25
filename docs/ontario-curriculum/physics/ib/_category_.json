@@ -1,0 +1,10 @@
+{
+  "label": "IB",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Physics \u2014 IB level."
+  }
+}

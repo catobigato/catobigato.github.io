@@ -1,0 +1,10 @@
+{
+  "label": "Interdisciplinary",
+  "position": 16,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Interdisciplinary books in the CatoBigato Ontario Curriculum library."
+  }
+}

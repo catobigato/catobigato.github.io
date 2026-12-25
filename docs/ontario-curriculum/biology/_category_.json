@@ -1,0 +1,10 @@
+{
+  "label": "Biology",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Biology books in the CatoBigato Ontario Curriculum library."
+  }
+}

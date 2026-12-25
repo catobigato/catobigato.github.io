@@ -1,0 +1,10 @@
+{
+  "label": "IB",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Biology \u2014 IB level."
+  }
+}

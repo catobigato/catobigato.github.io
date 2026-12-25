@@ -1,0 +1,10 @@
+{
+  "label": "French Immersion",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics \u2014 French Immersion level."
+  }
+}
