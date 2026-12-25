@@ -39,7 +39,13 @@ export default function GiscusComments(): React.JSX.Element {
         borderTop: '1px solid var(--ifm-color-emphasis-300)',
       }}
     >
-      <h2 style={{ fontSize: '1.2rem' }}>Comments</h2>
+      <h2 style={{ fontSize: '1.2rem', marginBottom: '0.25rem' }}>
+        Feedback — found an error or have a suggestion?
+      </h2>
+      <p style={{ color: 'var(--ifm-color-emphasis-700)', fontSize: '0.9rem' }}>
+        Tell us about a wrong answer, a typo, or something you'd like added to
+        this book. Sign in with GitHub to comment.
+      </p>
       <Giscus
         id="comments"
         repo={giscusConfig.repo}
