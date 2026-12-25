@@ -1,9 +1,30 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import type { NavbarItem } from '@docusaurus/theme-common';
+import tailwindPostcss from '@tailwindcss/postcss';
+import { NAV_TREE } from './src/cbg/navTree';
+import { t } from './src/cbg/i18n';
+import { APP } from './src/cbg/constants';
 
-// The public learning app. Every module on the home page links out to it.
-const APP = 'https://catobigato.com';
+// The header mirrors the app's: one entry per NAV_TREE group, in the same order,
+// each linking out to the live app. Groups with sub-items become dropdowns.
+function appNavItems(): NavbarItem[] {
+  return NAV_TREE.map((group): NavbarItem => {
+    const label: string = t(group.nameKey);
+    if (!('items' in group)) return { href: `${APP}${group.route}`, label, position: 'left' };
+    return {
+      type: 'dropdown',
+      label,
+      href: `${APP}${group.route}`,
+      position: 'left',
+      items: group.items.map((it) => ({
+        label: 'label' in it ? it.label : (t(it.nameKey) as string),
+        href: `${APP}${'route' in it ? it.route : `${group.route}#${group.id}-${it.id}`}`,
+      })),
+    };
+  });
+}
 
 async function createConfig(): Promise<Config> {
   const remarkMath = (await import('remark-math')).default;
@@ -12,7 +33,7 @@ async function createConfig(): Promise<Config> {
   return {
     title: 'CatoBigato',
     tagline: 'Learn anything with a clever cat by your side',
-    favicon: 'img/catobi-128.png',
+    favicon: 'assets/catobi-32.png',
 
     // Org-pages site served at the domain root. The home page lives at /, and
     // the Ontario Curriculum books live under /books.
@@ -23,7 +44,6 @@ async function createConfig(): Promise<Config> {
     projectName: 'catobigato.github.io',
 
     onBrokenLinks: 'warn',
-    onBrokenMarkdownLinks: 'warn',
 
     // Build with the Rust rspack bundler (via @docusaurus/faster). Faster, and
     // it sidesteps a webpack progress-bar plugin incompatibility.
@@ -44,6 +64,7 @@ async function createConfig(): Promise<Config> {
       format: 'detect',
       hooks: {
         onBrokenMarkdownImages: 'ignore',
+        onBrokenMarkdownLinks: 'warn',
       },
     },
 
@@ -51,6 +72,12 @@ async function createConfig(): Promise<Config> {
       defaultLocale: 'en',
       locales: ['en'],
     },
+
+    headTags: [
+      { tagName: 'link', attributes: { rel: 'icon', type: 'image/png', sizes: '64x64', href: '/assets/catobi-64.png' } },
+      { tagName: 'link', attributes: { rel: 'icon', type: 'image/png', sizes: '128x128', href: '/assets/catobi-128.png' } },
+      { tagName: 'link', attributes: { rel: 'apple-touch-icon', href: '/assets/catobi-128.png' } },
+    ],
 
     stylesheets: [
       {
@@ -84,13 +111,21 @@ async function createConfig(): Promise<Config> {
             priority: 0.5,
           },
           theme: {
-            customCss: './src/css/custom.css',
+            customCss: ['./src/css/custom.css', './src/css/tailwind.css', './src/cbg/app.css'],
           },
         } satisfies Preset.Options,
       ],
     ],
 
     plugins: [
+      // Tailwind v4, for the components ported from catobigato.com (src/cbg).
+      () => ({
+        name: 'tailwindcss',
+        configurePostCss(options) {
+          options.plugins.push(tailwindPostcss());
+          return options;
+        },
+      }),
       [
         '@easyops-cn/docusaurus-search-local',
         {
@@ -114,7 +149,7 @@ async function createConfig(): Promise<Config> {
         disableSwitch: false,
         respectPrefersColorScheme: true,
       },
-      image: 'img/catobi-128.png',
+      image: 'assets/catobi-128.png',
       metadata: [
         {
           name: 'keywords',
@@ -123,62 +158,15 @@ async function createConfig(): Promise<Config> {
         },
       ],
       navbar: {
+        // Brand is rendered by src/theme/Navbar/Logo (the app's mark + wordmark).
         title: 'CatoBigato',
-        logo: {
-          alt: 'CatoBigato',
-          src: 'img/catobi-128.png',
-        },
         items: [
-          { href: `${APP}/curriculum`, label: 'Curriculum', position: 'left' },
-          {
-            type: 'docSidebar',
-            sidebarId: 'booksSidebar',
-            position: 'left',
-            label: 'Books',
-          },
-          { href: `${APP}/library`, label: 'Library', position: 'left' },
-          { href: `${APP}/puzzles`, label: 'Puzzles', position: 'left' },
-          { href: `${APP}/games/luca`, label: 'Games', position: 'left' },
-          {
-            href: APP,
-            label: 'Open App ↗',
-            position: 'right',
-            className: 'navbar-cta',
-          },
+          ...appNavItems(),
+          { type: 'docSidebar', sidebarId: 'booksSidebar', position: 'left', label: 'Books' },
         ],
         hideOnScroll: false,
       },
-      footer: {
-        style: 'light',
-        links: [
-          {
-            title: 'Learn',
-            items: [
-              { label: 'Curriculum', href: `${APP}/curriculum` },
-              { label: 'Books', to: '/books' },
-              { label: 'Library', href: `${APP}/library` },
-              { label: 'Visualization', href: `${APP}/visualization` },
-            ],
-          },
-          {
-            title: 'Play',
-            items: [
-              { label: 'Puzzles', href: `${APP}/puzzles` },
-              { label: 'Games', href: `${APP}/games/luca` },
-              { label: "Rubik's Cube", href: `${APP}/cube` },
-              { label: 'Calculator', href: `${APP}/calculator` },
-            ],
-          },
-          {
-            title: 'CatoBigato',
-            items: [
-              { label: 'Open the app ↗', href: APP },
-              { label: 'Developers', href: `${APP}/developers` },
-            ],
-          },
-        ],
-        copyright: 'Copyright © 2026 CatoBigato.',
-      },
+      // The footer is src/theme/Footer (the app's slim footer).
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.vsDark,

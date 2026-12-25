@@ -1,107 +1,209 @@
 /**
- * CatoBigato theme — warm Ghibli-academic palette, aligned with catobigato.com.
+ * CatoBigato theme. Tokens are copied verbatim from catobigato.com
+ * (frontend/src/index.css) so the site and the app read as one product.
  */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
+/* ── Light theme (default) — warm Ghibli-academic palette ─────────────────── */
 :root {
-  /* ── Brand palette (from catobigato.com) ───────────────────────────────── */
-  --bg: #faf5ec;
-  --bg-2: #f3ebd8;
-  --bg-deep: #efe3ca;
-  --ink: #2a1e12;
-  --ink-soft: #5c4a36;
-  --ink-muted: #6b5b42;
-  --rule: rgba(42, 30, 18, 0.14);
-  --rule-soft: rgba(42, 30, 18, 0.08);
-  --orange: #e8743b;
-  --orange-d: #c95a22;
-  --orange-l: #f4a86a;
-  --cream: #fbe7c9;
-
-  --c-math: #4b6fe0;
-  --c-phys: #8757d9;
-  --c-chem: #1f9d6a;
-  --c-bio: #c44a6a;
-  --c-lit: #b8762d;
-  --c-art: #d94b7a;
-
   --font-serif: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
+  --bg:        #FAF5EC;
+  --bg-2:      #F3EBD8;
+  --bg-deep:   #EFE3CA;
+  --ink:       #2A1E12;
+  --ink-soft:  #5C4A36;
+  --ink-muted: #6B5B42;
+  --rule:      rgba(42, 30, 18, 0.14);
+  --rule-soft: rgba(42, 30, 18, 0.08);
+  --orange:    #E8743B;
+  --orange-d:  #C95A22;
+  --orange-l:  #F4A86A;
+  --cream:     #FBE7C9;
+  --pink:      #F2A8AE;
+  --amber:     #C97A1A;
+
+  --c-math:    #4B6FE0;
+  --c-phys:    #8757D9;
+  --c-chem:    #1F9D6A;
+  --c-bio:     #C44A6A;
+  --c-lit:     #B8762D;
+  --c-art:     #D94B7A;
+
+  --header-h: 52px;
+  --footer-h: 44px;
   --r-1: 3px;
   --r-2: 4px;
   --r-3: 6px;
+  --r-round: 999px;
+  --nav-bg: rgba(250, 245, 236, 0.85);
+  --shadow-card: 0 1px 4px rgba(42, 30, 18, 0.06), 0 4px 16px rgba(42, 30, 18, 0.04);
+  --shadow-float: 0 10px 30px -12px rgba(42, 30, 18, 0.18);
+  --shadow-mega: 0 24px 60px -20px rgba(42, 30, 18, 0.20), 0 6px 16px -8px rgba(42, 30, 18, 0.12);
 
-  /* ── Infima mapping ────────────────────────────────────────────────────── */
-  --ifm-color-primary: #c95a22;
-  --ifm-color-primary-dark: #b5501e;
-  --ifm-color-primary-darker: #aa4c1d;
-  --ifm-color-primary-darkest: #8c3e18;
-  --ifm-color-primary-light: #e06a35;
-  --ifm-color-primary-lighter: #e8743b;
-  --ifm-color-primary-lightest: #ee9064;
-
-  --ifm-background-color: #faf5ec;
-  --ifm-background-surface-color: #fffdf8;
-  --ifm-navbar-background-color: rgba(250, 245, 236, 0.85);
-  --ifm-footer-background-color: #f3ebd8;
+  /* ── Infima mapping ──────────────────────────────────────────────────── */
+  --ifm-color-primary: #C95A22;
+  --ifm-color-primary-dark: #B5501E;
+  --ifm-color-primary-darker: #AA4C1D;
+  --ifm-color-primary-darkest: #8C3E18;
+  --ifm-color-primary-light: #E06A35;
+  --ifm-color-primary-lighter: #E8743B;
+  --ifm-color-primary-lightest: #EE9064;
+  --ifm-background-color: var(--bg);
+  --ifm-background-surface-color: var(--bg);
+  --ifm-navbar-background-color: var(--nav-bg);
+  --ifm-navbar-height: var(--header-h);
+  --ifm-navbar-shadow: none;
+  --ifm-navbar-link-color: var(--ink-soft);
+  --ifm-navbar-link-hover-color: var(--ink);
   --ifm-font-family-base: var(--font-sans);
+  --ifm-font-family-monospace: var(--font-mono);
+  --ifm-font-color-base: var(--ink);
   --ifm-heading-font-weight: 700;
   --ifm-code-font-size: 95%;
-  --ifm-font-color-base: #2a1e12;
+  --ifm-dropdown-background-color: var(--bg);
+  --ifm-toc-border-color: var(--rule);
   --docusaurus-highlighted-code-line-bg: rgba(232, 116, 59, 0.1);
 }
 
 [data-theme='dark'] {
-  --bg: #1b1410;
-  --bg-2: #231a14;
-  --bg-deep: #120c08;
-  --ink: #faf1e2;
-  --ink-soft: #cdb997;
-  --ink-muted: #a89470;
-  --rule: rgba(250, 241, 226, 0.12);
+  --bg:        #1B1410;
+  --bg-2:      #231A14;
+  --bg-deep:   #120C08;
+  --ink:       #FAF1E2;
+  --ink-soft:  #CDB997;
+  --ink-muted: #A89470;
+  --rule:      rgba(250, 241, 226, 0.12);
   --rule-soft: rgba(250, 241, 226, 0.06);
-  --orange: #f18b4b;
-  --orange-l: #f8b681;
+  --orange:    #F18B4B;
+  --orange-l:  #F8B681;
+  --nav-bg: rgba(27, 20, 16, 0.78);
+  --shadow-card: 0 1px 4px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.2);
+  --shadow-float: 0 10px 30px -12px rgba(0, 0, 0, 0.4);
+  --shadow-mega: 0 24px 60px -20px rgba(0, 0, 0, 0.6), 0 6px 16px -8px rgba(0, 0, 0, 0.4);
 
-  --ifm-color-primary: #f18b4b;
-  --ifm-color-primary-dark: #ef7a30;
-  --ifm-color-primary-darker: #ee7122;
-  --ifm-color-primary-darkest: #d15c13;
-  --ifm-color-primary-light: #f39c66;
-  --ifm-color-primary-lighter: #f4a575;
-  --ifm-color-primary-lightest: #f8c29f;
-
-  --ifm-background-color: #1b1410;
-  --ifm-background-surface-color: #231a14;
-  --ifm-navbar-background-color: rgba(27, 20, 16, 0.85);
-  --ifm-footer-background-color: #231a14;
-  --ifm-font-color-base: #faf1e2;
+  --ifm-color-primary: #F18B4B;
+  --ifm-color-primary-dark: #EF7A30;
+  --ifm-color-primary-darker: #EE7122;
+  --ifm-color-primary-darkest: #D15C13;
+  --ifm-color-primary-light: #F39C66;
+  --ifm-color-primary-lighter: #F4A575;
+  --ifm-color-primary-lightest: #F8C29F;
   --docusaurus-highlighted-code-line-bg: rgba(241, 139, 75, 0.15);
 }
 
-html { font-family: var(--font-sans); }
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
 
-/* Navbar: subtle blur, brand title. */
+/* Paper grain — extremely subtle (as on the app). */
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background-image: radial-gradient(rgba(42, 30, 18, 0.025) 1px, transparent 1px);
+  background-size: 3px 3px;
+  mix-blend-mode: multiply;
+}
+[data-theme='dark'] body::before { display: none; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-muted); }
+
+/* ── Header (mirrors the app's <Header>) ─────────────────────────────────── */
 .navbar {
-  backdrop-filter: saturate(180%) blur(12px);
+  padding: 0 24px;
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
   border-bottom: 0.5px solid var(--rule);
-  box-shadow: none;
 }
-.navbar__title { font-weight: 700; letter-spacing: -0.01em; }
-.navbar__logo { height: 1.6rem; }
+/* Centre the module links between the brand and the right-hand tools. */
+.navbar__items:not(.navbar__items--right) > .navbar__brand,
+.navbar__items:not(.navbar__items--right) > :last-child { margin-right: auto; }
+.navbar__brand.cbg-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-right: 24px;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+/* Books search: compact until focused (the app's header has no search box). */
+.navbar__items--right .navbar__search-input,
+.navbar__items--right input[type='search'] { width: 6rem; transition: width 0.2s; }
+.navbar__items--right .navbar__search-input:focus,
+.navbar__items--right input[type='search']:focus { width: 14rem; }
+.navbar__items--right [class*='searchHintContainer'] { display: none; }
+.navbar__item.navbar__link,
+.navbar__item.dropdown > .navbar__link {
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 7px 10px;
+  border-radius: var(--r-1);
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s;
+}
+.navbar__item.dropdown { padding: 0; }
+.navbar__items .navbar__link { display: inline-flex; align-items: center; line-height: 1.4; }
+.navbar__items:not(.navbar__items--right) { gap: 2px; }
+.navbar__link:hover,
+.navbar__link--active { color: var(--ink); background: var(--rule-soft); }
+.navbar__link--active { color: var(--ink); }
+.dropdown > .navbar__link::after { border-width: 0.3em 0.3em 0; margin-left: 0.45em; opacity: 0.7; }
+/* Narrower desktops: the app's 11 modules + Books + search must still fit on
+   one line (Docusaurus only switches to the hamburger below 997px). */
+@media (max-width: 1400px) {
+  .navbar__item.navbar__link,
+  .navbar__item.dropdown > .navbar__link { font-size: 13px; padding: 6px 7px; }
+  .navbar__brand.cbg-brand { margin-right: 8px; }
+  .navbar__items--right .navbar__search-input,
+  .navbar__items--right input[type='search'] { width: 2.4rem; }
+}
+@media (max-width: 1220px) {
+  .dropdown > .navbar__link::after { display: none; }
+  .navbar__brand.cbg-brand > span:last-child { display: none; }
+}
+@media (max-width: 1100px) {
+  .navbar__item.navbar__link,
+  .navbar__item.dropdown > .navbar__link { font-size: 12.5px; padding: 6px 5px; }
+}
+/* External-link glyphs: the app's nav shows none. */
+.navbar [class*='iconExternalLink'],
+.dropdown__menu [class*='iconExternalLink'] { display: none; }
 
-/* The "Open App" CTA pill. */
-.navbar-cta {
-  background: var(--orange);
-  color: #fff !important;
-  border-radius: 999px;
-  padding: 0.35rem 0.9rem;
-  font-weight: 600;
-  transition: background 0.15s, transform 0.12s;
+/* Dropdowns styled like the app's mega-menu panels. */
+.dropdown__menu {
+  min-width: 15rem;
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  padding: 8px;
+  background: var(--bg);
+  border: 0.5px solid var(--rule);
+  border-radius: var(--r-3);
+  box-shadow: var(--shadow-mega);
 }
-.navbar-cta:hover { background: var(--orange-d); transform: translateY(-1px); }
+.dropdown__link {
+  font-size: 13px;
+  color: var(--ink);
+  border-radius: var(--r-1);
+  padding: 7px 10px;
+}
+.dropdown__link:hover { background: var(--rule-soft); color: var(--orange-d); }
+[data-theme='dark'] .dropdown__link:hover { color: var(--orange-l); }
+
+/* The app's footer is pinned to the viewport bottom; mirror it, and keep the
+   docs sidebar's last items clear of it. */
+.theme-doc-sidebar-menu { padding-bottom: var(--footer-h); }
 
 /* ── Book page helpers (books section) ─────────────────────────────────── */
 .book-meta {

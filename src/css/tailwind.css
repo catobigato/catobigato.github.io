@@ -1,0 +1,21 @@
+/*
+ * Tailwind v4 for the components ported from catobigato.com (src/cbg/**), so
+ * their utility classes render exactly as they do in the app.
+ *
+ * - No preflight: Docusaurus/Infima owns the base styles of the books section.
+ *   The ported pages get a scoped reset instead (src/cbg/app.css, `.cbg-app`).
+ * - Utilities are left UNLAYERED on purpose. Infima is unlayered, and unlayered
+ *   rules beat every layered rule, so layered utilities would lose even to
+ *   Infima's element selectors (h1, a, p…).
+ * - source(none) + @source: scan only the ported components, never docs/, so
+ *   prose in the 155 book pages can't mint stray utilities (e.g. `container`).
+ */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' source(none);
+@source '../cbg';
+
+@theme {
+  --font-serif: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}

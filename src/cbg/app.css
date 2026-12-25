@@ -1,0 +1,165 @@
+/* Ported from catobigato.com frontend/src/App.css (verbatim below the reset)
+   plus the base/animation rules the homepage relies on from index.css. */
+
+/* ── App surface: the app's body defaults, scoped ────────────────────────── */
+.cbg-app {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+
+  /* Neutralise Infima's element styles inside the ported pages. (A custom
+     property set to `inherit` inherits the PARENT'S PROPERTY, i.e. Infima's
+     orange — so colours/fonts are reset with real rules below, not vars.) */
+  --ifm-link-hover-color: currentColor;
+  --ifm-link-hover-decoration: none;
+  --ifm-paragraph-margin-bottom: 0;
+  --ifm-heading-margin-top: 0;
+  --ifm-heading-margin-bottom: 0;
+  --ifm-list-margin: 0;
+  --ifm-list-left-padding: 0;
+  --ifm-blockquote-border-left-width: 0;
+  --ifm-blockquote-padding-horizontal: 0;
+  --ifm-blockquote-padding-vertical: 0;
+}
+/* The app's own globals: `a { color: inherit; text-decoration: none }`, and
+   headings inherit their font (Tailwind preflight). These outrank Infima's
+   bare element rules; inline styles and :hover utilities still win. */
+.cbg-app :where(a) { color: inherit; text-decoration: none; }
+.cbg-app :where(h1, h2, h3, h4, h5, h6) { font-family: inherit; font-weight: inherit; line-height: inherit; color: inherit; }
+.cbg-app :where(blockquote) { font-size: inherit; color: inherit; }
+
+/* Scoped Tailwind preflight (zero specificity: any utility or inline style wins). */
+:where(.cbg-app) :where(*, ::before, ::after) { box-sizing: border-box; border: 0 solid; margin: 0; padding: 0; }
+:where(.cbg-app) :where(h1, h2, h3, h4, h5, h6) { font-size: inherit; font-weight: inherit; }
+:where(.cbg-app) :where(ol, ul) { list-style: none; }
+:where(.cbg-app) :where(img, svg) { display: block; vertical-align: middle; }
+:where(.cbg-app) :where(img) { max-width: 100%; height: auto; }
+:where(.cbg-app) :where(button) {
+  font: inherit; color: inherit; background-color: transparent; border-radius: 0; cursor: pointer;
+}
+/* The app's index.css has an UNLAYERED `button { font: inherit }`, which beats
+   Tailwind's layered text-and-font utilities, so app buttons ignore e.g.
+   `text-xs`/`font-medium`. Match that: this outranks the (unlayered) utilities
+   here; inline styles still win, as in the app. */
+.cbg-app button { font: inherit; }
+
+/* ── Animations (index.css) ──────────────────────────────────────────────── */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ── App.css (verbatim) ──────────────────────────────────────────────────── */
+
+/* ── Mascot backdrop glow (theme-aware) ──────────────────────────────────── */
+/* Soft disc behind the hero mascot. It frames the cat and, importantly, blends
+   the PNG's cut-out fringe into the page so it doesn't read as a halo. The
+   light-mode cream becomes a warm dark glow in dark mode (a bright cream disc
+   on the dark bg was itself showing up as a halo box). */
+.mascot-glow {
+  background: radial-gradient(circle at 50% 45%,
+    var(--cream, #FBE7C9) 0%,
+    color-mix(in oklab, var(--cream, #FBE7C9) 45%, transparent) 55%,
+    transparent 75%);
+}
+[data-theme="dark"] .mascot-glow {
+  background: radial-gradient(circle at 50% 45%,
+    color-mix(in oklab, var(--orange) 22%, transparent) 0%,
+    color-mix(in oklab, var(--orange) 10%, transparent) 50%,
+    transparent 72%);
+}
+
+/* ── Dark theme overrides ────────────────────────────────────────────────── */
+[data-theme="dark"] .sky-disc { opacity: 0.18; }
+[data-theme="dark"] .sky-cloud { opacity: 0.18; }
+
+/* ── Responsive — tablet ─────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  /* Hero section: stack vertically */
+  .hero-section {
+    grid-template-columns: 1fr !important;
+    padding: 40px 20px 48px !important;
+    gap: 32px !important;
+  }
+
+  /* Feature pillar rows: stack */
+  .pillars-row-big {
+    grid-template-columns: 1fr !important;
+  }
+  .pillars-row-small {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Calc preview */
+  .calc-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Flow steps */
+  .flow-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .flow-arrow {
+    display: none;
+  }
+
+  /* Ribbon */
+  .ribbon-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Subjects strip */
+  .subjects-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  /* Subjects strip head */
+  .subjects-head {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Quote: stack */
+  .quote-grid {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+  }
+}
+
+/* ── Responsive — mobile ─────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  /* Hide floating cards on small screens */
+  .float-card {
+    display: none !important;
+  }
+
+  /* Tutor window: hide rail */
+  .tutor-body {
+    grid-template-columns: 1fr !important;
+    min-height: auto !important;
+  }
+  .tutor-rail {
+    display: none !important;
+  }
+
+  /* Ribbon: single col */
+  .ribbon-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Subjects: 2 col */
+  .subjects-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Pillar hero: single col */
+  .pillar-hero {
+    grid-template-columns: 1fr !important;
+  }
+}

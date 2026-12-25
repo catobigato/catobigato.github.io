@@ -1,0 +1,260 @@
+{
+  "hero": {
+    "eyebrow": "AI study companion · K-12 to college",
+    "title_pre": "Learn anything with ",
+    "title_em": "a clever cat",
+    "title_post": " by your side.",
+    "lede": "CatoBigato is a warm, witty tutor that explains, quizzes, and graphs — across math, science, and the humanities. Snap a problem, ask in plain English, get a real teacher's answer — CatoBigato adapts to how you think.",
+    "startLearning": "Start learning",
+    "watchDemo": "Watch demo · 2 min",
+    "subjects": "Subjects",
+    "rating": "Student rating",
+    "solved": "Problems solved",
+    "floatSolve": "Solve for x",
+    "floatBalance": "Balance equation",
+    "floatEssay": "Essay graded",
+    "floatEssaySub": "A− · clear thesis",
+    "floatStreak": "14-day streak",
+    "floatStreakSub": "keep it up",
+    "languages": "Languages"
+  },
+  "pillars": {
+    "tag": "All your tools, gently arranged",
+    "title_pre": "Five tools, ",
+    "title_em": "one calm desk",
+    "title_post": ".",
+    "desc": "Each lives behind a single nav item up top — but here's what's inside.",
+    "open": "Open"
+  },
+  "pillar": {
+    "tutor": {
+      "tag": "The flagship",
+      "title_pre": "Just talk. ",
+      "title_em": "Catobi listens, thinks, and shows the work.",
+      "desc": "A chat-first tutor — attach knowledge bases, keep memory across sessions, draft essays in Co-Writer, switch to a TutorBot specialist per subject."
+    },
+    "calculator": {
+      "tag": "Compute",
+      "title_pre": "One calculator. ",
+      "title_em": "Six modes.",
+      "desc": "From arithmetic to symbolic calculus, with custom user-defined functions you can save and reuse.",
+      "modes": [
+        "Solve",
+        "Graph",
+        "Calculus",
+        "Matrix",
+        "Stats",
+        "Functions"
+      ]
+    },
+    "learning": {
+      "tag": "Practice",
+      "title_pre": "Notes, sets, exams — ",
+      "title_em": "one quiet record",
+      "title_post": ".",
+      "desc": "Write notes, build question sets, run timed exams, and rework what you missed. Catobi checks; teachers can too."
+    },
+    "puzzles": {
+      "tag": "Discover",
+      "title_pre": "Puzzles, daily. ",
+      "title_em": "Curriculum-aligned.",
+      "desc": "Browse a growing bank of curated problems — or design your own and share them. Version-controlled, exportable."
+    },
+    "social": {
+      "tag": "Together",
+      "title_pre": "Study with friends. ",
+      "title_em": "Or quietly alone.",
+      "desc": "Follow classmates, form study groups, share progress to Google Calendar or WeChat. Competition is opt-in and never loud."
+    },
+    "visual": {
+      "tag": "Visualize",
+      "title_pre": "Every concept, ",
+      "title_em": "drawn live",
+      "title_post": ".",
+      "desc": "Animated SVG diagrams across math, physics, chemistry, biology, literacy, and arts. Render is in your browser — fast and offline-friendly."
+    }
+  },
+  "tutorPreview": {
+    "tag": "AI Tutor · live preview",
+    "title_pre": "The whole tutor, ",
+    "title_em": "one quiet window",
+    "title_post": ".",
+    "desc": "Chat with Catobi, summon a TutorBot specialist, attach reading material, draft essays in Co-Writer — every mode shares the same memory of you.",
+    "greeting": "What are we learning today?",
+    "placeholder": "Ask Catobi anything — paste a problem, snap a photo, or just chat.",
+    "attach": "Attach",
+    "send": "Send",
+    "settings": "Settings",
+    "newChat": "New chat",
+    "chipLabel": "Try a prompt",
+    "example1": "Explain photosynthesis like I'm 11.",
+    "example2": "Solve x² − 5x + 6 = 0 step by step.",
+    "example3": "Critique the thesis of my essay (attached).",
+    "example4": "Quiz me on the French Revolution.",
+    "saveNotebook": "Save to Notebook",
+    "activity": "Activity"
+  },
+  "calcPreview": {
+    "tag": "Calculator · live",
+    "title_pre": "Type math like you'd speak it. ",
+    "title_em": "See it come alive.",
+    "desc": "Catobi writes back in natural language, beautifully typeset math, and live graphs. Interrupt her any time — argue, follow up, or ask 'wait, why?'",
+    "list1": "Live graphing and a geometry sketchpad.",
+    "list2": "Symbolic math — not just numerical answers.",
+    "list3": "Reads photos including handwritten formulas.",
+    "list4": "Custom user-defined functions you can save, share, version.",
+    "tabSolve": "Solve",
+    "tabGraph": "Graph",
+    "tabNotes": "Notes",
+    "explain": "Power rule term-by-term: ∫3x² = x³, ∫2x = x². Don't forget the constant of integration"
+  },
+  "subjectsStrip": {
+    "tag": "Subjects covered",
+    "title_pre": "From grade school to grad school, ",
+    "title_em": "nearly every subject",
+    "title_post": ".",
+    "desc": "Catobi speaks a different language for every field — same warmth, same patience."
+  },
+  "flow": {
+    "tag": "How it works",
+    "title_pre": "One question, ",
+    "title_em": "five gentle steps",
+    "title_post": ".",
+    "desc": "More than answers. Catobi teaches the way of thinking that produced them.",
+    "step1_title": "Snap or type",
+    "step1_desc": "Photo of a worksheet, a PDF, or a question typed in your own words.",
+    "step2_title": "Catobi listens",
+    "step2_desc": "She figures out what's actually being asked, in whichever language you used.",
+    "step3_title": "Works it out",
+    "step3_desc": "Step-by-step reasoning — proofs shown, diagrams drawn, units checked.",
+    "step4_title": "Quizzes back",
+    "step4_desc": "A short follow-up to make sure it sticks. Never punishing, always playful.",
+    "step5_title": "Tracks the streak",
+    "step5_desc": "Quiet progress notes you'll actually want to read."
+  },
+  "quote": {
+    "text_pre": "\"I'm not here to take the test for you — I'm here to make you ",
+    "text_em": "actually enjoy",
+    "text_post": " the subject you've been dreading.\"",
+    "attr": "your orange tutor"
+  },
+  "subjects": {
+    "math": "Mathematics",
+    "physics": "Physics",
+    "chemistry": "Chemistry",
+    "biology": "Biology",
+    "literacy": "Literacy",
+    "arts": "Arts",
+    "general": "General"
+  },
+  "navTree": {
+    "tutor": {
+      "blurb": "Talk to Catobi. Explanations, drafts, and memory across sessions.",
+      "chat": "Chat",
+      "tutorbot": "TutorBot",
+      "cowriter": "Co-Writer",
+      "book": "Read books",
+      "knowledge": "Knowledge base",
+      "memory": "Memory"
+    },
+    "calculator": {
+      "blurb": "Six modes in one — from arithmetic to symbolic.",
+      "basic": "Basic",
+      "scientific": "Scientific",
+      "calculus": "Calculus",
+      "algebra": "Algebra solver",
+      "graphing": "Graphing",
+      "custom": "Custom functions"
+    },
+    "learning": {
+      "blurb": "Notes, sets, exams — your study record in one place.",
+      "notes": "Notes",
+      "sets": "Question sets",
+      "exams": "Timed exams",
+      "practice": "Practice",
+      "corrections": "Corrections study",
+      "stats": "Stats & reports"
+    },
+    "puzzles": {
+      "blurb": "Curriculum-aligned problems & user-made puzzles.",
+      "browse": "Browse puzzles",
+      "daily": "Daily puzzle",
+      "create": "Create a puzzle",
+      "mine": "My puzzles",
+      "aligned": "Curriculum sets",
+      "import": "Import / export"
+    },
+    "social": {
+      "blurb": "Friends, groups, and gentle, opt-in study competition.",
+      "friends": "Friends",
+      "groups": "Study groups",
+      "messages": "Messages",
+      "feed": "Activity feed",
+      "board": "Leaderboards",
+      "calendar": "Share to Calendar"
+    },
+    "visual": {
+      "blurb": "Every subject as an animated, interactive SVG.",
+      "math": "Mathematics",
+      "phys": "Physics",
+      "chem": "Chemistry",
+      "bio": "Biology",
+      "lit": "Literacy",
+      "arts": "Arts",
+      "algo": "Algorithms",
+      "mia": "Mia — STEM canvas"
+    },
+    "games": {
+      "blurb": "Math, logic, and strategy games.",
+      "luca": "Luca Games"
+    },
+    "cube": {
+      "blurb": "A growing collection of twisty puzzles.",
+      "puzzle": "Twisty puzzle"
+    },
+    "curriculum": {
+      "blurb": "Full interactive courses — learn, practise, and save your progress.",
+      "math": "Math",
+      "physics": "Physics",
+      "math10": "Grade 10 Math",
+      "math11": "Grade 11 Functions",
+      "math12": "Grade 12 Advanced Functions",
+      "math12cv": "Grade 12 Calculus & Vectors",
+      "math12dm": "Grade 12 Data Management",
+      "ibsl": "IB Math AA SL",
+      "ibhl": "IB Math AA HL",
+      "search": "Search all volumes",
+      "gradeBands": "Browse by grade",
+      "streams": "Browse by stream"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "tutor": "Tutor",
+    "calculator": "M-Calculator",
+    "learning": "Learning",
+    "puzzles": "Puzzles",
+    "social": "Social",
+    "visualization": "Visualization",
+    "profile": "Profile",
+    "settings": "Settings",
+    "nav.games": "Games",
+    "games": "Games",
+    "cube": "Rubik's Cube",
+    "developers": "Developers",
+    "curriculum": "Curriculum",
+    "library": "Library",
+    "studio": "Course Studio",
+    "studioCommunity": "Community courses",
+    "studioCourses": "My courses"
+  },
+  "footer": {
+    "madeWith": "Made with care",
+    "about": "About",
+    "blog": "Blog",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "reference": "Reference"
+  }
+}
