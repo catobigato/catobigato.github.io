@@ -27,11 +27,11 @@
  */
 export const giscusConfig = {
   repo: 'catobigato/catobigato.github.io' as `${string}/${string}`,
-  // Pre-filled from the live repo (gh api graphql). Safe, factual value.
   repoId: 'R_kgDOWhwVzw',
-  // Fill this in after enabling Discussions and choosing a category (see above).
-  category: 'General',
-  categoryId: 'REPLACE_WITH_CATEGORY_ID',
+  // "Comments" category (Announcement format: only maintainers + giscus open
+  // threads; anyone signed in can comment on a book's thread).
+  category: 'Comments',
+  categoryId: 'DIC_kwDOWhwVz84DOXw8',
   // One thread per page, keyed by the page's URL path.
   mapping: 'pathname' as const,
 };
