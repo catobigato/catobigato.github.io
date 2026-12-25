@@ -53,6 +53,22 @@ as GitHub Discussions. Configure them once in `src/giscus.config.ts`:
 Until `categoryId` is set, book pages show a short "comments not configured" note
 instead of the widget — the site still builds and works.
 
+## Release
+
+Work on `dev` (or a `feat/*` / `fix/*` / `chore/*` branch); `main` is the
+released branch. Release with:
+
+```bash
+bin/release.sh -m "What this release does"      # --help for all options
+```
+
+It verifies the build, squashes the branch, merges it into `main`, tags
+`v{major}.{minor}.{patch}.{build}`, pushes, syncs `dev`, and waits for the Pages
+deploy. Only the project owner's account may commit and push here: the script
+refuses to run unless the repo's git identity, the `origin` SSH key and every
+released commit all belong to that account, and it scans the released files
+(PDF text included) for personal data first, since this repo is public.
+
 ## Deploy
 
 A GitHub Actions workflow (`.github/workflows/deploy.yml`) builds the site and
