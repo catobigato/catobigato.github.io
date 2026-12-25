@@ -168,7 +168,9 @@ def _book_page(book: dict, subject_label: str, position: int) -> str:
     level = book["level"]
     program = book.get("program") or level
     slug = book["slug"]
-    pdf_url = f"{APP}/library/{book['pdf']}"
+    # PDFs are hosted by this site (static/library/…, the same paths the app
+    # used under /library/…). A raw <a> in MDX stays a plain file link.
+    pdf_url = f"/library/{book['pdf']}"
     reader_url = f"{APP}/library/{slug}"
     course = book.get("course")
     course_url = f"{APP}/curriculum/{course}" if course else None
@@ -182,7 +184,7 @@ def _book_page(book: dict, subject_label: str, position: int) -> str:
 
     actions = [
         f'<a className="button button--primary button--lg" href="{pdf_url}" '
-        f'target="_blank" rel="noopener noreferrer">⬇️ Download PDF</a>',
+        f'download>⬇️ Download PDF</a>',
         f'<a className="button button--secondary button--lg" href="{reader_url}" '
         f'target="_blank" rel="noopener noreferrer">📖 Read online</a>',
     ]
