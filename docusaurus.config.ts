@@ -161,8 +161,9 @@ async function createConfig(): Promise<Config> {
         // Brand is rendered by src/theme/Navbar/Logo (the app's mark + wordmark).
         title: 'CatoBigato',
         items: [
-          ...appNavItems(),
+          // Books is this site's own main section, so it leads; the app modules follow.
           { type: 'docSidebar', sidebarId: 'booksSidebar', position: 'left', label: 'Books' },
+          ...appNavItems(),
         ],
         hideOnScroll: false,
       },
