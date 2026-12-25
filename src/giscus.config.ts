@@ -16,7 +16,7 @@
  *
  *   gh api graphql -f query='
  *   query {
- *     repository(owner: "MaggieMaomao", name: "catobigato.github.io-docusaurus") {
+ *     repository(owner: "catobigato", name: "catobigato.github.io") {
  *       id
  *       discussionCategories(first: 25) { nodes { id name } }
  *     }
@@ -26,9 +26,9 @@
  * cannot resolve a thread (the build still succeeds).
  */
 export const giscusConfig = {
-  repo: 'MaggieMaomao/catobigato.github.io-docusaurus' as `${string}/${string}`,
+  repo: 'catobigato/catobigato.github.io' as `${string}/${string}`,
   // Pre-filled from the live repo (gh api graphql). Safe, factual value.
-  repoId: 'R_kgDOWhtyiw',
+  repoId: 'R_kgDOWhwVzw',
   // Fill this in after enabling Discussions and choosing a category (see above).
   category: 'General',
   categoryId: 'REPLACE_WITH_CATEGORY_ID',

@@ -1,41 +1,109 @@
 /**
- * CatoBigato Books theme — warm cream + orange, to echo the learning app.
+ * CatoBigato theme — warm Ghibli-academic palette, aligned with catobigato.com.
  */
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
-  --ifm-color-primary: #d9641e;
-  --ifm-color-primary-dark: #c35a1b;
-  --ifm-color-primary-darker: #b85519;
-  --ifm-color-primary-darkest: #974615;
-  --ifm-color-primary-light: #e07638;
-  --ifm-color-primary-lighter: #e37f44;
-  --ifm-color-primary-lightest: #ea9a6a;
+  /* ── Brand palette (from catobigato.com) ───────────────────────────────── */
+  --bg: #faf5ec;
+  --bg-2: #f3ebd8;
+  --bg-deep: #efe3ca;
+  --ink: #2a1e12;
+  --ink-soft: #5c4a36;
+  --ink-muted: #6b5b42;
+  --rule: rgba(42, 30, 18, 0.14);
+  --rule-soft: rgba(42, 30, 18, 0.08);
+  --orange: #e8743b;
+  --orange-d: #c95a22;
+  --orange-l: #f4a86a;
+  --cream: #fbe7c9;
 
-  --ifm-background-color: #faf6ef;
+  --c-math: #4b6fe0;
+  --c-phys: #8757d9;
+  --c-chem: #1f9d6a;
+  --c-bio: #c44a6a;
+  --c-lit: #b8762d;
+  --c-art: #d94b7a;
+
+  --font-serif: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --r-1: 3px;
+  --r-2: 4px;
+  --r-3: 6px;
+
+  /* ── Infima mapping ────────────────────────────────────────────────────── */
+  --ifm-color-primary: #c95a22;
+  --ifm-color-primary-dark: #b5501e;
+  --ifm-color-primary-darker: #aa4c1d;
+  --ifm-color-primary-darkest: #8c3e18;
+  --ifm-color-primary-light: #e06a35;
+  --ifm-color-primary-lighter: #e8743b;
+  --ifm-color-primary-lightest: #ee9064;
+
+  --ifm-background-color: #faf5ec;
   --ifm-background-surface-color: #fffdf8;
-  --ifm-font-family-base: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --ifm-heading-font-weight: 800;
-  --ifm-navbar-background-color: #fffdf8;
+  --ifm-navbar-background-color: rgba(250, 245, 236, 0.85);
+  --ifm-footer-background-color: #f3ebd8;
+  --ifm-font-family-base: var(--font-sans);
+  --ifm-heading-font-weight: 700;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(217, 100, 30, 0.1);
+  --ifm-font-color-base: #2a1e12;
+  --docusaurus-highlighted-code-line-bg: rgba(232, 116, 59, 0.1);
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #ef9a5e;
-  --ifm-color-primary-dark: #ec8842;
-  --ifm-color-primary-darker: #ea7f34;
-  --ifm-color-primary-darkest: #d1641a;
-  --ifm-color-primary-light: #f2ac7a;
-  --ifm-color-primary-lighter: #f4b588;
-  --ifm-color-primary-lightest: #f8d0b3;
+  --bg: #1b1410;
+  --bg-2: #231a14;
+  --bg-deep: #120c08;
+  --ink: #faf1e2;
+  --ink-soft: #cdb997;
+  --ink-muted: #a89470;
+  --rule: rgba(250, 241, 226, 0.12);
+  --rule-soft: rgba(250, 241, 226, 0.06);
+  --orange: #f18b4b;
+  --orange-l: #f8b681;
 
-  --ifm-background-color: #1c1813;
-  --ifm-background-surface-color: #262019;
-  --docusaurus-highlighted-code-line-bg: rgba(239, 154, 94, 0.15);
+  --ifm-color-primary: #f18b4b;
+  --ifm-color-primary-dark: #ef7a30;
+  --ifm-color-primary-darker: #ee7122;
+  --ifm-color-primary-darkest: #d15c13;
+  --ifm-color-primary-light: #f39c66;
+  --ifm-color-primary-lighter: #f4a575;
+  --ifm-color-primary-lightest: #f8c29f;
+
+  --ifm-background-color: #1b1410;
+  --ifm-background-surface-color: #231a14;
+  --ifm-navbar-background-color: rgba(27, 20, 16, 0.85);
+  --ifm-footer-background-color: #231a14;
+  --ifm-font-color-base: #faf1e2;
+  --docusaurus-highlighted-code-line-bg: rgba(241, 139, 75, 0.15);
 }
 
-/* Book metadata chips at the top of each book page. */
+html { font-family: var(--font-sans); }
+
+/* Navbar: subtle blur, brand title. */
+.navbar {
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 0.5px solid var(--rule);
+  box-shadow: none;
+}
+.navbar__title { font-weight: 700; letter-spacing: -0.01em; }
+.navbar__logo { height: 1.6rem; }
+
+/* The "Open App" CTA pill. */
+.navbar-cta {
+  background: var(--orange);
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-weight: 600;
+  transition: background 0.15s, transform 0.12s;
+}
+.navbar-cta:hover { background: var(--orange-d); transform: translateY(-1px); }
+
+/* ── Book page helpers (books section) ─────────────────────────────────── */
 .book-meta {
   display: flex;
   flex-wrap: wrap;
@@ -48,26 +116,19 @@
   border-radius: 999px;
   padding: 0.15rem 0.7rem;
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ifm-color-emphasis-800);
 }
 .book-meta .chip.level {
-  background: rgba(217, 100, 30, 0.12);
-  border-color: rgba(217, 100, 30, 0.3);
-  color: var(--ifm-color-primary-darkest);
+  background: rgba(232, 116, 59, 0.12);
+  border-color: rgba(232, 116, 59, 0.3);
+  color: var(--orange-d);
 }
-[data-theme='dark'] .book-meta .chip.level {
-  color: var(--ifm-color-primary-lightest);
-}
-
-/* Big call-to-action buttons for Read / Download / Course. */
+[data-theme='dark'] .book-meta .chip.level { color: var(--orange-l); }
 .book-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
   margin: 1.25rem 0 1.75rem;
 }
-.book-actions a {
-  text-decoration: none;
-  font-weight: 700;
-}
+.book-actions a { text-decoration: none; font-weight: 600; }

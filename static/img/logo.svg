@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CatoBigato Books">
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#d9641e"/>
-  <!-- open book -->
-  <path d="M14 22c6-3 12-3 18 0 6-3 12-3 18 0v22c-6-3-12-3-18 0-6-3-12-3-18 0V22z" fill="#fffdf8"/>
-  <path d="M32 22v22" stroke="#d9641e" stroke-width="2.5" stroke-linecap="round"/>
-  <!-- cat ears -->
-  <path d="M18 22l-3-9 9 4z" fill="#fffdf8"/>
-  <path d="M46 22l3-9-9 4z" fill="#fffdf8"/>
-</svg>

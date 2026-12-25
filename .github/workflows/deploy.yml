@@ -28,24 +28,9 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
-      # This repo is the org-pages repo (catobigato.github.io), served at the
-      # domain root. The site's baseUrl is /books/, so stage the build under a
-      # books/ subfolder and add a root redirect to it.
-      - name: Stage site under /books
-        run: |
-          rm -rf _site
-          mkdir -p _site/books
-          cp -r build/. _site/books/
-          cat > _site/index.html <<'HTML'
-          <!doctype html><meta charset="utf-8">
-          <meta http-equiv="refresh" content="0; url=/books/">
-          <link rel="canonical" href="/books/">
-          <title>CatoBigato Books</title>
-          <a href="/books/">CatoBigato Books</a>
-          HTML
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: build
 
   deploy:
     needs: build
