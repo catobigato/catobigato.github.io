@@ -77,6 +77,8 @@ async function createConfig(): Promise<Config> {
       { tagName: 'link', attributes: { rel: 'icon', type: 'image/png', sizes: '64x64', href: '/assets/catobi-64.png' } },
       { tagName: 'link', attributes: { rel: 'icon', type: 'image/png', sizes: '128x128', href: '/assets/catobi-128.png' } },
       { tagName: 'link', attributes: { rel: 'apple-touch-icon', href: '/assets/catobi-128.png' } },
+      // The site's author is always shown as "maomao" — never the owner's personal name.
+      { tagName: 'meta', attributes: { name: 'author', content: 'maomao' } },
     ],
 
     stylesheets: [
@@ -99,6 +101,7 @@ async function createConfig(): Promise<Config> {
             remarkPlugins: [remarkMath],
             rehypePlugins: [rehypeKatex],
             showLastUpdateTime: false,
+            // Keep false: it would print the git commit author's account name on every page.
             showLastUpdateAuthor: false,
           },
           blog: false,
