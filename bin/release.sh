@@ -16,8 +16,9 @@
 # pinned when unset or wrong), (2) `origin` uses the `github-maomao` SSH alias,
 # (3) that SSH key authenticates to GitHub as MaggieMaomao, and (4) every
 # commit being released is authored AND committed by her. The repo is PUBLIC,
-# so her email is never written here — only its sha256 is, to verify it. On a
-# fresh clone, set it once:  git config user.email <her email>
+# and every commit and tag publishes its author's email, so she commits here
+# with her GitHub noreply address only — never a real inbox. The release pins
+# that address and refuses any commit carrying another one.
 #
 # The repo is public, so files being released (including PDF text) are also
 # scanned for personal names before anything is committed or pushed.
@@ -81,8 +82,9 @@ GITHUB_REPO="catobigato/catobigato.github.io"
 SSH_ALIAS="github-maomao"
 REMOTE_URL="git@${SSH_ALIAS}:${GITHUB_REPO}.git"
 REQUIRED_GIT_USER="MaggieMaomao"
-# sha256 of her commit email (the plaintext stays out of this public repo).
-REQUIRED_GIT_EMAIL_SHA256="d18f68a2ca3121dc060efd5429dd552e0dfce6332e189c8cebb963ed91a5a605"
+# Her GitHub noreply address: commits still link to her account, but no real
+# inbox is published. (Settings → Emails on github.com shows it.)
+REQUIRED_GIT_EMAIL="141160672+MaggieMaomao@users.noreply.github.com"
 DEPLOY_WORKFLOW="deploy.yml"
 SITE_URL="https://catobigato.github.io"
 
@@ -162,7 +164,6 @@ run() {
 
 g() { git -C "$PROJECT_ROOT" "$@"; }
 
-sha256() { printf '%s' "$1" | sha256sum | cut -d' ' -f1; }
 
 elapsed_time() {
     local secs=$(( $(date +%s) - START_TIME ))
@@ -243,9 +244,8 @@ parse_args() {
 # -----------------------------------------------------------------------------
 # Sole-committer guard
 # -----------------------------------------------------------------------------
-# Pin the repo-local identity to MaggieMaomao. The name is pinned outright; the
-# email can only be verified (by hash), so a missing/wrong one is fatal with a
-# one-line fix — never guessed, never taken from the global config.
+# Pin the repo-local identity to MaggieMaomao + her noreply address — never
+# taken from the global config, which may carry a real inbox.
 ensure_identity() {
     local user email
     user=$(g config --local user.name || true)
@@ -255,15 +255,9 @@ ensure_identity() {
         dim "Pinning repo user.name to ${REQUIRED_GIT_USER} (was: ${user:-<unset>})"
         g config --local user.name "$REQUIRED_GIT_USER" || { error "Could not set git user.name"; exit 4; }
     fi
-    if [[ -z "$email" || "$(sha256 "$email")" != "$REQUIRED_GIT_EMAIL_SHA256" ]]; then
-        if [[ -z "$email" ]]; then
-            error "Repo git user.email is unset."
-        else
-            error "Repo git user.email (${email}) is not ${REQUIRED_GIT_USER}'s commit email."
-        fi
-        dim "Only ${REQUIRED_GIT_USER} commits to this repo. Set her email once, then re-run:"
-        dim "    git -C ${PROJECT_ROOT} config user.email <${REQUIRED_GIT_USER}'s email>"
-        exit 4
+    if [[ "$email" != "$REQUIRED_GIT_EMAIL" ]]; then
+        dim "Pinning repo user.email to ${REQUIRED_GIT_EMAIL} (was: ${email:+a different address}${email:-<unset>})"
+        g config --local user.email "$REQUIRED_GIT_EMAIL" || { error "Could not set git user.email"; exit 4; }
     fi
     # Refuse anything that would override the repo identity at commit time.
     local v
@@ -308,15 +302,14 @@ ensure_commits_authored() {
     while IFS=$'\t' read -r sha name email cname cemail; do
         [[ -z "$sha" ]] && continue
         if [[ "$name" != "$REQUIRED_GIT_USER" || "$cname" != "$REQUIRED_GIT_USER" \
-              || "$(sha256 "$email")" != "$REQUIRED_GIT_EMAIL_SHA256" \
-              || "$(sha256 "$cemail")" != "$REQUIRED_GIT_EMAIL_SHA256" ]]; then
-            error "Commit ${sha:0:10} is by ${name} / committed by ${cname} — not ${REQUIRED_GIT_USER}."
+              || "$email" != "$REQUIRED_GIT_EMAIL" || "$cemail" != "$REQUIRED_GIT_EMAIL" ]]; then
+            error "Commit ${sha:0:10} is by ${name} / committed by ${cname}, or carries an email other than ${REQUIRED_GIT_USER}'s noreply address."
             bad=1
         fi
     done < <(g log --format='%H%x09%an%x09%ae%x09%cn%x09%ce' "$range")
     if [[ "$bad" == 1 ]]; then
-        dim "Only ${REQUIRED_GIT_USER} may appear in this repo's history. Squash (the default)"
-        dim "re-commits the work as her, or rewrite those commits before releasing."
+        dim "Only ${REQUIRED_GIT_USER} (noreply address) may appear in this repo's history. Squash"
+        dim "(the default) re-commits the work as her, or rewrite those commits before releasing."
         exit 4
     fi
 }

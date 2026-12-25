@@ -1,0 +1,28 @@
+# Matched only as a WHOLE word — for words that appear inside innocent ones
+# (ass/class, dick/Dickens, cock/cockpit, retard/retardant, crap/scrap).
+# Lowercase, one per line. Biology terms are deliberately NOT listed: this is a
+# study site and readers discuss anatomy and reproduction legitimately.
+ass
+arse
+asses
+dick
+dicks
+cock
+cocks
+tits
+titty
+boobs
+pussy
+damn
+crap
+crappy
+retard
+retarded
+retards
+chink
+spic
+kike
+stfu
+gtfo
+wtf
+kys

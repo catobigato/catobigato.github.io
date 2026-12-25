@@ -41,17 +41,24 @@ changes, then rebuild. Do not hand-edit the generated pages.
 
 ## Comments (giscus)
 
-Comments on each book page are powered by [giscus](https://giscus.app) and stored
-as GitHub Discussions. Configure them once in `src/giscus.config.ts`:
+Each book page ends with a feedback thread (errors, suggestions) powered by
+[giscus](https://giscus.app) and stored in this repo's **Discussions → Comments**
+category (Announcement format, so only maintainers and giscus open threads; anyone
+signed in to GitHub can comment). Settings live in `src/giscus.config.ts`; the
+[giscus GitHub App](https://github.com/apps/giscus) must stay installed on the repo.
 
-1. On `catobigato/catobigato.github.io`, enable **Discussions**
-   (Settings → General → Features), and add a category for the threads.
-2. Install the [giscus GitHub App](https://github.com/apps/giscus) on the repo.
-3. Read the category id and paste it as `categoryId` in `src/giscus.config.ts`
-   (the `repoId` is already filled in).
+**Word filter.** `.github/workflows/comment-filter.yml` runs on every new or edited
+comment and deletes it (or hides it as abuse) if it contains a blocked word. The
+deletion and the matched word show in that run's summary under **Actions**. Lists:
 
-Until `categoryId` is set, book pages show a short "comments not configured" note
-instead of the widget — the site still builds and works.
+| File | Matched |
+|---|---|
+| `.github/moderation/blocked-stems.txt` | anywhere inside a word, look-alikes too (`f*ck`, `sh1t`, `f u c k`) |
+| `.github/moderation/blocked-words.txt` | whole words only (`ass` but not `class`) |
+| `.github/moderation/allowed-words.txt` | innocent words containing a stem (`scunthorpe`) |
+
+Test a phrase locally: `node .github/scripts/moderate-comment.mjs --test "some text"`.
+Block a repeat offender in the org's Settings → Moderation → Blocked users.
 
 ## Release
 
