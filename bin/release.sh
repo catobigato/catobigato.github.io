@@ -91,8 +91,9 @@ SITE_URL="https://catobigato.github.io"
 # Personal tokens that must never reach this public repo — stored as sha256 of
 # the lowercase word, or of the two-word phrase joined by one space, so this
 # public file never names what it protects. Files are scanned by hashing every
-# word fragment of 4-7 letters and every adjacent word pair. Her public GitHub
-# handle ("maggiemaomao") is allowed. To add a token:
+# word fragment of 4-7 letters and every adjacent word pair. Her GitHub handle
+# ("maggiemaomao") is tolerated only in repo tooling (bin/, .github/, README) —
+# anything that becomes a web page must say "maomao" instead. To add a token:
 #     printf '%s' '<word or two words>' | sha256sum
 PII_TOKEN_SHA256=(
     aae5be5f6474904b686f639e0fcfd2be440121cd889fa381a94b71750758345e
@@ -482,9 +483,13 @@ do_privacy_scan() {
 import hashlib, re, sys
 targets = set(sys.argv[1].split(","))
 WORD = re.compile(r"[a-z]+")
-def found(text):
+TOOLING = ("bin/", ".github/", "README.md")       # not part of any web page
+def found(text, allow_handle=False):
     """Word fragments of 4-7 letters + adjacent word pairs, hashed and compared."""
-    words = WORD.findall(text.lower().replace("maggiemaomao", " "))
+    text = text.lower()
+    if allow_handle:
+        text = text.replace("maggiemaomao", " ")
+    words = WORD.findall(text)
     hits = set()
     for w in set(words):
         for n in range(4, 8):
@@ -505,7 +510,7 @@ for f in sys.argv[2:]:
         continue
     if b"\0" in data[:8192]:
         continue                                        # other binary assets
-    for h in found(data.decode("utf-8", "ignore")):
+    for h in found(data.decode("utf-8", "ignore"), allow_handle=f.startswith(TOOLING)):
         problems.append(f"{f}: '{h}'")
 if pdfs:
     try:
