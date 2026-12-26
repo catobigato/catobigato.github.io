@@ -1,5 +1,6 @@
 {
   "label": "Social Studies",
+  "key": "social-studies",
   "position": 11,
   "collapsible": true,
   "collapsed": true,

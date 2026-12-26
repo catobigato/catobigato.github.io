@@ -1,5 +1,6 @@
 {
   "label": "Chemistry",
+  "key": "chemistry",
   "position": 4,
   "collapsible": true,
   "collapsed": true,

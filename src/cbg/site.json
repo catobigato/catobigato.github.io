@@ -1,0 +1,29 @@
+{
+  "en": {
+    "site.books": "Books",
+    "site.feedbackTitle": "Feedback — found an error or have a suggestion?",
+    "site.feedbackBody": "Tell us about a wrong answer, a typo, or something you'd like added to this book. Sign in with GitHub to comment.",
+    "site.commentsOff": "Comments are not configured yet.",
+    "site.blog": "Blog",
+    "site.commentsTitle": "Comments",
+    "site.commentsBody": "Sign in with GitHub to join the conversation."
+  },
+  "zh": {
+    "site.books": "书库",
+    "site.feedbackTitle": "反馈 —— 发现错误或有改进建议？",
+    "site.feedbackBody": "如果发现答案有误、错别字，或希望本书增加某些内容，请告诉我们。使用 GitHub 账号登录即可评论。",
+    "site.commentsOff": "评论功能尚未配置。",
+    "site.blog": "博客",
+    "site.commentsTitle": "评论",
+    "site.commentsBody": "使用 GitHub 账号登录即可参与讨论。"
+  },
+  "fr": {
+    "site.books": "Livres",
+    "site.feedbackTitle": "Commentaires — une erreur ou une suggestion ?",
+    "site.feedbackBody": "Signalez-nous une réponse erronée, une coquille ou un ajout souhaité pour ce livre. Connectez-vous avec GitHub pour commenter.",
+    "site.commentsOff": "Les commentaires ne sont pas encore configurés.",
+    "site.blog": "Blog",
+    "site.commentsTitle": "Commentaires",
+    "site.commentsBody": "Connectez-vous avec GitHub pour participer à la discussion."
+  }
+}

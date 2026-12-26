@@ -1,5 +1,6 @@
 {
   "label": "AP",
+  "key": "chemistry/ap",
   "position": 3,
   "collapsible": true,
   "collapsed": true,

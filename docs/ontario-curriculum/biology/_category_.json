@@ -1,5 +1,6 @@
 {
   "label": "Biology",
+  "key": "biology",
   "position": 5,
   "collapsible": true,
   "collapsed": true,

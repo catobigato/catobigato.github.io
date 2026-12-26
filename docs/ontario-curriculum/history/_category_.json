@@ -1,5 +1,6 @@
 {
   "label": "History",
+  "key": "history",
   "position": 10,
   "collapsible": true,
   "collapsed": true,

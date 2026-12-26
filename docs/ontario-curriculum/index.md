@@ -1,8 +1,8 @@
 ---
-title: Ontario Curriculum
-sidebar_label: Overview
+title: "Ontario Curriculum"
+sidebar_label: "Overview"
 slug: /
-description: Printable PDF books for the Ontario K–12 curriculum, from CatoBigato.
+description: "Printable PDF books for the Ontario K–12 curriculum, from CatoBigato."
 ---
 
 # Ontario Curriculum

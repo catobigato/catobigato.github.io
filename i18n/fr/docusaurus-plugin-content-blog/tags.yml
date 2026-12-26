@@ -1,0 +1,12 @@
+announcement:
+  label: Annonce
+  permalink: /announcement
+  description: Les nouvelles de CatoBigato
+books:
+  label: Livres
+  permalink: /books
+  description: Les livres PDF imprimables
+languages:
+  label: Langues
+  permalink: /languages
+  description: Les éditions chinoise et française du site

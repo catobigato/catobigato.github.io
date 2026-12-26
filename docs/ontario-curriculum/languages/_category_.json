@@ -1,5 +1,6 @@
 {
   "label": "World Languages",
+  "key": "languages",
   "position": 9,
   "collapsible": true,
   "collapsed": true,

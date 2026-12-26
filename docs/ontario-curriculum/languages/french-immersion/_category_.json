@@ -1,5 +1,6 @@
 {
   "label": "French Immersion",
+  "key": "languages/french-immersion",
   "position": 2,
   "collapsible": true,
   "collapsed": true,

@@ -1,5 +1,6 @@
 {
   "label": "Arts",
+  "key": "arts",
   "position": 13,
   "collapsible": true,
   "collapsed": true,
