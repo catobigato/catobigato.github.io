@@ -4,8 +4,15 @@ import type * as Preset from '@docusaurus/preset-classic';
 import type { NavbarItem } from '@docusaurus/theme-common';
 import tailwindPostcss from '@tailwindcss/postcss';
 import { NAV_TREE } from './src/cbg/navTree';
-import { t } from './src/cbg/i18n';
+import { translate } from './src/cbg/strings';
 import { APP } from './src/cbg/constants';
+import { rmSync } from 'node:fs';
+import { join } from 'node:path';
+
+// Labels here are English. The /zh-CN/ and /fr/ navbars are translated by
+// i18n/<locale>/docusaurus-theme-classic/navbar.json (scripts/generate_i18n.py).
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const t = (key: string): any => translate('en', key);
 
 // The header mirrors the app's: one entry per NAV_TREE group, in the same order,
 // each linking out to the live app. Groups with sub-items become dropdowns.
@@ -68,9 +75,16 @@ async function createConfig(): Promise<Config> {
       },
     },
 
+    // English at /, Chinese at /zh-CN/, French at /fr/ — chosen from the
+    // navbar's language menu. Book PDFs stay English (they are the originals).
     i18n: {
       defaultLocale: 'en',
-      locales: ['en'],
+      locales: ['en', 'zh-CN', 'fr'],
+      localeConfigs: {
+        en: { label: 'English', htmlLang: 'en' },
+        'zh-CN': { label: '中文', htmlLang: 'zh-CN' },
+        fr: { label: 'Français', htmlLang: 'fr' },
+      },
     },
 
     headTags: [
@@ -104,7 +118,31 @@ async function createConfig(): Promise<Config> {
             // Keep false: it would print the git commit author's account name on every page.
             showLastUpdateAuthor: false,
           },
-          blog: false,
+          // The blog lives at /blog (posts in blog/, translations in
+          // i18n/<locale>/docusaurus-plugin-content-blog/). Author: maomao.
+          blog: {
+            routeBasePath: '/blog',
+            showReadingTime: true,
+            readingTime: ({ content, locale, frontMatter, defaultReadingTime }) =>
+              defaultReadingTime({ content, locale, frontMatter, options: { wordsPerMinute: 200 } }),
+            feedOptions: {
+              type: ['rss', 'atom'],
+              xslt: true,
+              title: 'CatoBigato Blog',
+              copyright: `© ${new Date().getFullYear()} CatoBigato`,
+            },
+            editUrl: undefined,
+            remarkPlugins: [remarkMath],
+            rehypePlugins: [rehypeKatex],
+            onInlineTags: 'warn',
+            onInlineAuthors: 'throw',
+            onUntruncatedBlogPosts: 'ignore',
+            blogTitle: 'Blog',
+            blogDescription: 'News and notes from CatoBigato.',
+            blogSidebarTitle: 'Recent posts',
+            blogSidebarCount: 20,
+            postsPerPage: 10,
+          },
           pages: {
             remarkPlugins: [remarkMath],
             rehypePlugins: [rehypeKatex],
@@ -129,17 +167,30 @@ async function createConfig(): Promise<Config> {
           return options;
         },
       }),
+      // static/ is copied into every locale's build, which would ship the 116 MB
+      // of PDFs three times. Book pages link to the one copy at /library/…, so
+      // drop the duplicates from the /zh-CN/ and /fr/ builds.
+      () => ({
+        name: 'single-copy-library',
+        async postBuild({ outDir, i18n }) {
+          if (i18n.currentLocale !== i18n.defaultLocale) {
+            rmSync(join(outDir, 'library'), { recursive: true, force: true });
+          }
+        },
+      }),
       [
         '@easyops-cn/docusaurus-search-local',
         {
           hashed: true,
-          language: ['en'],
+          language: ['en', 'zh', 'fr'],
           highlightSearchTermsOnTargetPage: true,
           explicitSearchResultPath: true,
           docsDir: 'docs',
           docsRouteBasePath: '/books',
           indexDocs: true,
-          indexBlog: false,
+          indexBlog: true,
+          blogDir: 'blog',
+          blogRouteBasePath: '/blog',
           indexPages: false,
           searchBarPosition: 'right',
         },
@@ -165,8 +216,10 @@ async function createConfig(): Promise<Config> {
         title: 'CatoBigato',
         items: [
           // Books is this site's own main section, so it leads; the app modules follow.
-          { type: 'docSidebar', sidebarId: 'booksSidebar', position: 'left', label: 'Books' },
+          { type: 'docSidebar', sidebarId: 'booksSidebar', position: 'left', label: t('site.books') },
+          { to: '/blog', label: t('site.blog'), position: 'left' },
           ...appNavItems(),
+          { type: 'localeDropdown', position: 'right' },
         ],
         hideOnScroll: false,
       },

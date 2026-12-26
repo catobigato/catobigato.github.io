@@ -1,0 +1,260 @@
+{
+  "hero": {
+    "eyebrow": "AI 学习伙伴 · 中小学到大学",
+    "title_pre": "有一只",
+    "title_em": "聪明的小橘猫",
+    "title_post": "陪你学习。",
+    "lede": "CatoBigato 是一只温柔又聪明的小橘猫，能讲题、出题、画图 — 数学、科学、人文，全都行。拍下题目，用你自己的话提问 — CatoBigato 会顺着你的思路一起想。",
+    "startLearning": "开始学习",
+    "watchDemo": "看演示 (2 分钟)",
+    "subjects": "科目",
+    "rating": "学生评分",
+    "solved": "已解题目",
+    "floatSolve": "解出 x",
+    "floatBalance": "配平方程",
+    "floatEssay": "作文已评",
+    "floatEssaySub": "A− · 论点清晰",
+    "floatStreak": "连续 14 天",
+    "floatStreakSub": "今天也来啦",
+    "languages": "语言"
+  },
+  "pillars": {
+    "tag": "把所有工具，温柔地摆好",
+    "title_pre": "五件工具，",
+    "title_em": "一张安静的书桌",
+    "title_post": "。",
+    "desc": "每个都藏在顶部的一个菜单后 — 这里能看到它们各自有什么。",
+    "open": "打开"
+  },
+  "pillar": {
+    "tutor": {
+      "tag": "招牌功能",
+      "title_pre": "直接说话就好。",
+      "title_em": "Catobi 会听、会想、把过程写给你看。",
+      "desc": "以对话为中心的导师 — 可挂载知识库、跨会话保留记忆、用 Co-Writer 写作、按学科切换 TutorBot 专家。"
+    },
+    "calculator": {
+      "tag": "计算",
+      "title_pre": "一只计算器，",
+      "title_em": "六种模式",
+      "desc": "从加减乘除到符号微积分，还能像 Excel 一样定义自己的函数并保存复用。",
+      "modes": [
+        "求解",
+        "绘图",
+        "微积分",
+        "矩阵",
+        "统计",
+        "函数"
+      ]
+    },
+    "learning": {
+      "tag": "练习",
+      "title_pre": "笔记、题集、考试 — ",
+      "title_em": "一处安静的学习痕迹",
+      "title_post": "。",
+      "desc": "写笔记、做题集、定时考试、错题重做。Catobi 帮你批改，老师也能加入。"
+    },
+    "puzzles": {
+      "tag": "发现",
+      "title_pre": "每日一题，",
+      "title_em": "紧贴教学大纲",
+      "desc": "海量精选问题任你浏览，也能自己设计、分享谜题。版本可控，可导出。"
+    },
+    "social": {
+      "tag": "一起",
+      "title_pre": "和朋友一起学，",
+      "title_em": "也可以安静自学",
+      "desc": "关注同学、组建小组、把学习计划同步到日历或微信。竞赛永远可选，从不打扰。"
+    },
+    "visual": {
+      "tag": "看见",
+      "title_pre": "每个知识点，",
+      "title_em": "都画给你看",
+      "title_post": "。",
+      "desc": "数理化生、语文与艺术 — 全部以动态 SVG 呈现。完全在浏览器中渲染，离线也能用。"
+    }
+  },
+  "tutorPreview": {
+    "tag": "AI 导师 · 实时预览",
+    "title_pre": "整个导师工作台，",
+    "title_em": "一扇安静的窗",
+    "title_post": "。",
+    "desc": "和 Catobi 聊天、召唤学科 TutorBot 专家、挂载阅读材料、用 Co-Writer 写作 — 所有模式共享同一份对你的记忆。",
+    "greeting": "今天想学点什么？",
+    "placeholder": "问 Catobi 任何问题 — 粘贴题目、拍照，或者直接聊聊。",
+    "attach": "附件",
+    "send": "发送",
+    "settings": "设置",
+    "newChat": "新对话",
+    "chipLabel": "试试这些提问",
+    "example1": "用小学生能懂的话讲讲光合作用。",
+    "example2": "一步步解方程 x² − 5x + 6 = 0。",
+    "example3": "帮我评一下论文（附件）里的论点。",
+    "example4": "用 5 道题考考我法国大革命。",
+    "saveNotebook": "保存到笔记本",
+    "activity": "活动"
+  },
+  "calcPreview": {
+    "tag": "计算器 · 实时",
+    "title_pre": "像说话一样输入算式，",
+    "title_em": "看它活起来",
+    "desc": "Catobi 用自然语言、漂亮的数学排版和动态图形回应你。中途随时可以打断她、追问她、跟她吵两句。",
+    "list1": "实时绘图与几何画板。",
+    "list2": "符号计算 — 不只是数值答案。",
+    "list3": "拍照即识别，含手写公式。",
+    "list4": "支持自定义函数，可保存、共享与版本管理。",
+    "tabSolve": "解题",
+    "tabGraph": "绘图",
+    "tabNotes": "笔记",
+    "explain": "把每一项分开积分：∫3x² = x³，∫2x = x²。记得加常数 C"
+  },
+  "subjectsStrip": {
+    "tag": "覆盖的学科",
+    "title_pre": "从小学到大学，",
+    "title_em": "几乎每个学科",
+    "title_post": "。",
+    "desc": "Catobi 在不同的学科里说不同的语言 — 但都同样温柔耐心。"
+  },
+  "flow": {
+    "tag": "怎么学",
+    "title_pre": "一个问题，",
+    "title_em": "五步到底",
+    "title_post": "。",
+    "desc": "比直接给答案更进一步 — Catobi 教的是想问题的方法。",
+    "step1_title": "拍照或输入",
+    "step1_desc": "一张作业照片、一个 PDF，或者用自己的话提问。",
+    "step2_title": "Catobi 听懂",
+    "step2_desc": "她知道你在问什么 — 无论你用的是哪种语言。",
+    "step3_title": "一步步推导",
+    "step3_desc": "证明写清楚，图画出来，单位也帮你检查。",
+    "step4_title": "反过来考你",
+    "step4_desc": "用一个小练习确认你真的懂了 — 永远不会让人难堪。",
+    "step5_title": "记录你的进步",
+    "step5_desc": "安静、好看的学习记录，你自己会想翻开看的那种。"
+  },
+  "quote": {
+    "text_pre": "「我不会替你考试 — 但我会让你",
+    "text_em": "真的喜欢上",
+    "text_post": "那门让你头痛的课。」",
+    "attr": "你的小橘猫导师"
+  },
+  "subjects": {
+    "math": "数学",
+    "physics": "物理",
+    "chemistry": "化学",
+    "biology": "生物",
+    "literacy": "语文",
+    "arts": "艺术",
+    "general": "通用"
+  },
+  "navTree": {
+    "tutor": {
+      "blurb": "和 Catobi 对话 — 讲解、写作、跨会话的记忆，全在一处。",
+      "chat": "对话",
+      "tutorbot": "导师机器人",
+      "cowriter": "协同写作",
+      "book": "读书模式",
+      "knowledge": "知识库",
+      "memory": "记忆"
+    },
+    "calculator": {
+      "blurb": "六合一计算器 — 从基础算术到符号计算。",
+      "basic": "基础",
+      "scientific": "科学",
+      "calculus": "微积分",
+      "algebra": "代数求解",
+      "graphing": "函数绘图",
+      "custom": "自定义函数"
+    },
+    "learning": {
+      "blurb": "笔记、题集、考试 — 学习痕迹一处收集。",
+      "notes": "笔记",
+      "sets": "题集",
+      "exams": "限时考试",
+      "practice": "练习",
+      "corrections": "错题重做",
+      "stats": "统计与报告"
+    },
+    "puzzles": {
+      "blurb": "贴合教材的题目，以及社区创作的谜题。",
+      "browse": "浏览谜题",
+      "daily": "每日一题",
+      "create": "创建谜题",
+      "mine": "我的谜题",
+      "aligned": "教材题集",
+      "import": "导入/导出"
+    },
+    "social": {
+      "blurb": "朋友、学习小组、温柔的良性竞争。",
+      "friends": "朋友",
+      "groups": "学习小组",
+      "messages": "私信",
+      "feed": "动态",
+      "board": "排行榜",
+      "calendar": "分享到日历"
+    },
+    "visual": {
+      "blurb": "每门学科都化作可交互的动态 SVG。",
+      "math": "数学",
+      "phys": "物理",
+      "chem": "化学",
+      "bio": "生物",
+      "lit": "语文",
+      "arts": "艺术",
+      "algo": "算法",
+      "mia": "Mia — STEM 画布"
+    },
+    "games": {
+      "blurb": "数学、逻辑和策略游戏。",
+      "luca": "Luca 游戏"
+    },
+    "cube": {
+      "blurb": "不断丰富的扭计骰合集。",
+      "puzzle": "扭计骰"
+    },
+    "curriculum": {
+      "blurb": "完整的互动课程——学习、练习并保存你的进度。",
+      "math": "数学",
+      "physics": "物理",
+      "math10": "十年级数学",
+      "math11": "十一年级函数",
+      "math12": "十二年级高级函数",
+      "math12cv": "十二年级微积分与向量",
+      "math12dm": "十二年级数据管理",
+      "ibsl": "IB 数学 AA SL",
+      "ibhl": "IB 数学 AA HL",
+      "search": "搜索全部课程",
+      "gradeBands": "按年级浏览",
+      "streams": "按课程体系浏览"
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "tutor": "导师",
+    "calculator": "M-计算器",
+    "learning": "学习",
+    "puzzles": "谜题",
+    "social": "社区",
+    "visualization": "可视化",
+    "profile": "个人资料",
+    "settings": "设置",
+    "nav.games": "游戏",
+    "games": "游戏",
+    "cube": "魔方",
+    "developers": "开发者",
+    "curriculum": "课程",
+    "library": "资源库",
+    "studio": "课程工作室",
+    "studioCommunity": "社区课程",
+    "studioCourses": "我的课程"
+  },
+  "footer": {
+    "madeWith": "用心做的学习伙伴",
+    "about": "关于",
+    "blog": "博客",
+    "privacy": "隐私",
+    "terms": "条款",
+    "contact": "联系",
+    "reference": "参考"
+  }
+}

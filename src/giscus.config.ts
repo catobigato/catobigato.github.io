@@ -32,8 +32,8 @@ export const giscusConfig = {
   // threads; anyone signed in can comment on a book's thread).
   category: 'Comments',
   categoryId: 'DIC_kwDOWhwVz84DOXw8',
-  // One thread per page, keyed by the page's URL path.
-  mapping: 'pathname' as const,
+  // Threads are keyed per book, not per URL: the English, Chinese and French
+  // pages of a book share ONE thread (see threadKey in GiscusComments).
 };
 
 export const giscusConfigured =

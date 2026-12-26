@@ -1,0 +1,226 @@
+{
+  "title": {
+    "message": "CatoBigato",
+    "description": "The title in the navbar"
+  },
+  "item.label.Books": {
+    "message": "书库",
+    "description": "Navbar item with label Books"
+  },
+  "item.label.Blog": {
+    "message": "博客",
+    "description": "Navbar item with label Blog"
+  },
+  "item.label.Tutor": {
+    "message": "导师",
+    "description": "Navbar item with label Tutor"
+  },
+  "item.label.Chat": {
+    "message": "对话",
+    "description": "Navbar item with label Chat"
+  },
+  "item.label.TutorBot": {
+    "message": "导师机器人",
+    "description": "Navbar item with label TutorBot"
+  },
+  "item.label.Co-Writer": {
+    "message": "协同写作",
+    "description": "Navbar item with label Co-Writer"
+  },
+  "item.label.Read books": {
+    "message": "读书模式",
+    "description": "Navbar item with label Read books"
+  },
+  "item.label.Knowledge base": {
+    "message": "知识库",
+    "description": "Navbar item with label Knowledge base"
+  },
+  "item.label.Memory": {
+    "message": "记忆",
+    "description": "Navbar item with label Memory"
+  },
+  "item.label.M-Calculator": {
+    "message": "M-计算器",
+    "description": "Navbar item with label M-Calculator"
+  },
+  "item.label.Learning": {
+    "message": "学习",
+    "description": "Navbar item with label Learning"
+  },
+  "item.label.Question sets": {
+    "message": "题集",
+    "description": "Navbar item with label Question sets"
+  },
+  "item.label.Practice": {
+    "message": "练习",
+    "description": "Navbar item with label Practice"
+  },
+  "item.label.Timed exams": {
+    "message": "限时考试",
+    "description": "Navbar item with label Timed exams"
+  },
+  "item.label.Corrections study": {
+    "message": "错题重做",
+    "description": "Navbar item with label Corrections study"
+  },
+  "item.label.Stats & reports": {
+    "message": "统计与报告",
+    "description": "Navbar item with label Stats & reports"
+  },
+  "item.label.Notes": {
+    "message": "笔记",
+    "description": "Navbar item with label Notes"
+  },
+  "item.label.Curriculum": {
+    "message": "课程",
+    "description": "Navbar item with label Curriculum"
+  },
+  "item.label.Math": {
+    "message": "数学",
+    "description": "Navbar item with label Math"
+  },
+  "item.label.Grade 10 Math": {
+    "message": "十年级数学",
+    "description": "Navbar item with label Grade 10 Math"
+  },
+  "item.label.Grade 11 Functions": {
+    "message": "十一年级函数",
+    "description": "Navbar item with label Grade 11 Functions"
+  },
+  "item.label.Grade 12 Advanced Functions": {
+    "message": "十二年级高级函数",
+    "description": "Navbar item with label Grade 12 Advanced Functions"
+  },
+  "item.label.Grade 12 Calculus & Vectors": {
+    "message": "十二年级微积分与向量",
+    "description": "Navbar item with label Grade 12 Calculus & Vectors"
+  },
+  "item.label.Grade 12 Data Management": {
+    "message": "十二年级数据管理",
+    "description": "Navbar item with label Grade 12 Data Management"
+  },
+  "item.label.IB Math AA SL": {
+    "message": "IB 数学 AA SL",
+    "description": "Navbar item with label IB Math AA SL"
+  },
+  "item.label.IB Math AA HL": {
+    "message": "IB 数学 AA HL",
+    "description": "Navbar item with label IB Math AA HL"
+  },
+  "item.label.Physics": {
+    "message": "物理",
+    "description": "Navbar item with label Physics"
+  },
+  "item.label.Library": {
+    "message": "资源库",
+    "description": "Navbar item with label Library"
+  },
+  "item.label.Puzzles": {
+    "message": "谜题",
+    "description": "Navbar item with label Puzzles"
+  },
+  "item.label.Browse puzzles": {
+    "message": "浏览谜题",
+    "description": "Navbar item with label Browse puzzles"
+  },
+  "item.label.Daily puzzle": {
+    "message": "每日一题",
+    "description": "Navbar item with label Daily puzzle"
+  },
+  "item.label.Create a puzzle": {
+    "message": "创建谜题",
+    "description": "Navbar item with label Create a puzzle"
+  },
+  "item.label.My puzzles": {
+    "message": "我的谜题",
+    "description": "Navbar item with label My puzzles"
+  },
+  "item.label.Curriculum sets": {
+    "message": "教材题集",
+    "description": "Navbar item with label Curriculum sets"
+  },
+  "item.label.Import / export": {
+    "message": "导入/导出",
+    "description": "Navbar item with label Import / export"
+  },
+  "item.label.Games": {
+    "message": "游戏",
+    "description": "Navbar item with label Games"
+  },
+  "item.label.Luca Games": {
+    "message": "Luca 游戏",
+    "description": "Navbar item with label Luca Games"
+  },
+  "item.label.Rubik's Cube": {
+    "message": "魔方",
+    "description": "Navbar item with label Rubik's Cube"
+  },
+  "item.label.Twisty puzzle": {
+    "message": "扭计骰",
+    "description": "Navbar item with label Twisty puzzle"
+  },
+  "item.label.Social": {
+    "message": "社区",
+    "description": "Navbar item with label Social"
+  },
+  "item.label.Friends": {
+    "message": "朋友",
+    "description": "Navbar item with label Friends"
+  },
+  "item.label.Study groups": {
+    "message": "学习小组",
+    "description": "Navbar item with label Study groups"
+  },
+  "item.label.Messages": {
+    "message": "私信",
+    "description": "Navbar item with label Messages"
+  },
+  "item.label.Activity feed": {
+    "message": "动态",
+    "description": "Navbar item with label Activity feed"
+  },
+  "item.label.Leaderboards": {
+    "message": "排行榜",
+    "description": "Navbar item with label Leaderboards"
+  },
+  "item.label.Share to Calendar": {
+    "message": "分享到日历",
+    "description": "Navbar item with label Share to Calendar"
+  },
+  "item.label.Visualization": {
+    "message": "可视化",
+    "description": "Navbar item with label Visualization"
+  },
+  "item.label.Mathematics": {
+    "message": "数学",
+    "description": "Navbar item with label Mathematics"
+  },
+  "item.label.Chemistry": {
+    "message": "化学",
+    "description": "Navbar item with label Chemistry"
+  },
+  "item.label.Biology": {
+    "message": "生物",
+    "description": "Navbar item with label Biology"
+  },
+  "item.label.Literacy": {
+    "message": "语文",
+    "description": "Navbar item with label Literacy"
+  },
+  "item.label.Arts": {
+    "message": "艺术",
+    "description": "Navbar item with label Arts"
+  },
+  "item.label.Algorithms": {
+    "message": "算法",
+    "description": "Navbar item with label Algorithms"
+  },
+  "item.label.Mia — STEM canvas": {
+    "message": "Mia — STEM 画布",
+    "description": "Navbar item with label Mia — STEM canvas"
+  },
+  "item.label.Developers": {
+    "message": "开发者",
+    "description": "Navbar item with label Developers"
+  }
+}

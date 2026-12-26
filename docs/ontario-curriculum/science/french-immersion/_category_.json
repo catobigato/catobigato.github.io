@@ -1,5 +1,6 @@
 {
   "label": "French Immersion",
+  "key": "science/french-immersion",
   "position": 2,
   "collapsible": true,
   "collapsed": true,

@@ -1,0 +1,226 @@
+{
+  "title": {
+    "message": "CatoBigato",
+    "description": "The title in the navbar"
+  },
+  "item.label.Books": {
+    "message": "Livres",
+    "description": "Navbar item with label Books"
+  },
+  "item.label.Blog": {
+    "message": "Blog",
+    "description": "Navbar item with label Blog"
+  },
+  "item.label.Tutor": {
+    "message": "Tuteur",
+    "description": "Navbar item with label Tutor"
+  },
+  "item.label.Chat": {
+    "message": "Conversation",
+    "description": "Navbar item with label Chat"
+  },
+  "item.label.TutorBot": {
+    "message": "TutorBot",
+    "description": "Navbar item with label TutorBot"
+  },
+  "item.label.Co-Writer": {
+    "message": "Co-Rédaction",
+    "description": "Navbar item with label Co-Writer"
+  },
+  "item.label.Read books": {
+    "message": "Lecture",
+    "description": "Navbar item with label Read books"
+  },
+  "item.label.Knowledge base": {
+    "message": "Base de connaissances",
+    "description": "Navbar item with label Knowledge base"
+  },
+  "item.label.Memory": {
+    "message": "Mémoire",
+    "description": "Navbar item with label Memory"
+  },
+  "item.label.M-Calculator": {
+    "message": "M-Calculatrice",
+    "description": "Navbar item with label M-Calculator"
+  },
+  "item.label.Learning": {
+    "message": "Apprentissage",
+    "description": "Navbar item with label Learning"
+  },
+  "item.label.Question sets": {
+    "message": "Séries d'exercices",
+    "description": "Navbar item with label Question sets"
+  },
+  "item.label.Practice": {
+    "message": "Entraînement",
+    "description": "Navbar item with label Practice"
+  },
+  "item.label.Timed exams": {
+    "message": "Examens chronométrés",
+    "description": "Navbar item with label Timed exams"
+  },
+  "item.label.Corrections study": {
+    "message": "Étude des corrections",
+    "description": "Navbar item with label Corrections study"
+  },
+  "item.label.Stats & reports": {
+    "message": "Stats & rapports",
+    "description": "Navbar item with label Stats & reports"
+  },
+  "item.label.Notes": {
+    "message": "Notes",
+    "description": "Navbar item with label Notes"
+  },
+  "item.label.Curriculum": {
+    "message": "Programme",
+    "description": "Navbar item with label Curriculum"
+  },
+  "item.label.Math": {
+    "message": "Maths",
+    "description": "Navbar item with label Math"
+  },
+  "item.label.Grade 10 Math": {
+    "message": "Maths 10e année",
+    "description": "Navbar item with label Grade 10 Math"
+  },
+  "item.label.Grade 11 Functions": {
+    "message": "Fonctions 11e année",
+    "description": "Navbar item with label Grade 11 Functions"
+  },
+  "item.label.Grade 12 Advanced Functions": {
+    "message": "Fonctions avancées 12e année",
+    "description": "Navbar item with label Grade 12 Advanced Functions"
+  },
+  "item.label.Grade 12 Calculus & Vectors": {
+    "message": "Calcul et vecteurs 12e",
+    "description": "Navbar item with label Grade 12 Calculus & Vectors"
+  },
+  "item.label.Grade 12 Data Management": {
+    "message": "Gestion des données 12e",
+    "description": "Navbar item with label Grade 12 Data Management"
+  },
+  "item.label.IB Math AA SL": {
+    "message": "IB Math AA NM",
+    "description": "Navbar item with label IB Math AA SL"
+  },
+  "item.label.IB Math AA HL": {
+    "message": "IB Math AA NS",
+    "description": "Navbar item with label IB Math AA HL"
+  },
+  "item.label.Physics": {
+    "message": "Physique",
+    "description": "Navbar item with label Physics"
+  },
+  "item.label.Library": {
+    "message": "Bibliothèque",
+    "description": "Navbar item with label Library"
+  },
+  "item.label.Puzzles": {
+    "message": "Énigmes",
+    "description": "Navbar item with label Puzzles"
+  },
+  "item.label.Browse puzzles": {
+    "message": "Parcourir",
+    "description": "Navbar item with label Browse puzzles"
+  },
+  "item.label.Daily puzzle": {
+    "message": "Énigme du jour",
+    "description": "Navbar item with label Daily puzzle"
+  },
+  "item.label.Create a puzzle": {
+    "message": "Créer une énigme",
+    "description": "Navbar item with label Create a puzzle"
+  },
+  "item.label.My puzzles": {
+    "message": "Mes énigmes",
+    "description": "Navbar item with label My puzzles"
+  },
+  "item.label.Curriculum sets": {
+    "message": "Séries par programme",
+    "description": "Navbar item with label Curriculum sets"
+  },
+  "item.label.Import / export": {
+    "message": "Import / export",
+    "description": "Navbar item with label Import / export"
+  },
+  "item.label.Games": {
+    "message": "Jeux",
+    "description": "Navbar item with label Games"
+  },
+  "item.label.Luca Games": {
+    "message": "Jeux Luca",
+    "description": "Navbar item with label Luca Games"
+  },
+  "item.label.Rubik's Cube": {
+    "message": "Rubik's Cube",
+    "description": "Navbar item with label Rubik's Cube"
+  },
+  "item.label.Twisty puzzle": {
+    "message": "Casse-tête rotatif",
+    "description": "Navbar item with label Twisty puzzle"
+  },
+  "item.label.Social": {
+    "message": "Social",
+    "description": "Navbar item with label Social"
+  },
+  "item.label.Friends": {
+    "message": "Amis",
+    "description": "Navbar item with label Friends"
+  },
+  "item.label.Study groups": {
+    "message": "Groupes d'étude",
+    "description": "Navbar item with label Study groups"
+  },
+  "item.label.Messages": {
+    "message": "Messages",
+    "description": "Navbar item with label Messages"
+  },
+  "item.label.Activity feed": {
+    "message": "Fil d'activité",
+    "description": "Navbar item with label Activity feed"
+  },
+  "item.label.Leaderboards": {
+    "message": "Classements",
+    "description": "Navbar item with label Leaderboards"
+  },
+  "item.label.Share to Calendar": {
+    "message": "Partager à l'agenda",
+    "description": "Navbar item with label Share to Calendar"
+  },
+  "item.label.Visualization": {
+    "message": "Visualisation",
+    "description": "Navbar item with label Visualization"
+  },
+  "item.label.Mathematics": {
+    "message": "Mathématiques",
+    "description": "Navbar item with label Mathematics"
+  },
+  "item.label.Chemistry": {
+    "message": "Chimie",
+    "description": "Navbar item with label Chemistry"
+  },
+  "item.label.Biology": {
+    "message": "Biologie",
+    "description": "Navbar item with label Biology"
+  },
+  "item.label.Literacy": {
+    "message": "Lettres",
+    "description": "Navbar item with label Literacy"
+  },
+  "item.label.Arts": {
+    "message": "Arts",
+    "description": "Navbar item with label Arts"
+  },
+  "item.label.Algorithms": {
+    "message": "Algorithmes",
+    "description": "Navbar item with label Algorithms"
+  },
+  "item.label.Mia — STEM canvas": {
+    "message": "Mia — toile STEM",
+    "description": "Navbar item with label Mia — STEM canvas"
+  },
+  "item.label.Developers": {
+    "message": "Développeurs",
+    "description": "Navbar item with label Developers"
+  }
+}

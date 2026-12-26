@@ -37,7 +37,7 @@ export default function AppFooter() {
       </div>
       <div className="hidden sm:flex items-center gap-[14px]">
         <a href={APP} className={link}>{t('footer.about')}</a>
-        <a href={`${APP}/posts`} className={link}>{t('footer.blog')}</a>
+        <Link to="/blog" className={link}>{t('footer.blog')}</Link>
         <Link to="/books" className={link}>{t('footer.reference')}</Link>
         <a href="https://github.com/catobigato" className={link}>{t('footer.contact')}</a>
       </div>

@@ -36,8 +36,37 @@ python3 scripts/generate_books.py \
   --catalog /path/to/catobigato.com/frontend/public/library/catalog.json
 ```
 
-It wipes and rewrites `docs/ontario-curriculum/`. Re-run it whenever the library
-changes, then rebuild. Do not hand-edit the generated pages.
+It wipes and rewrites `docs/ontario-curriculum/` and its Chinese and French
+copies under `i18n/`. Re-run it whenever the library changes, then rebuild. Do
+not hand-edit the generated pages.
+
+## Languages
+
+English is served at `/`, Chinese at `/zh-CN/` and French at `/fr/`, chosen from
+the 文A menu in the navbar. `npm run build` builds all three; `npm start -- --locale fr`
+previews one. Book titles and the PDFs stay as published (the original editions),
+and every language links to the single copy of each PDF under `/library/`.
+
+| What | Where the translations come from |
+|---|---|
+| Homepage, navbar, footer | the app's own strings — `python3 scripts/sync_app_strings.py` copies them into `src/cbg/{en,zh,fr}.json` and writes `i18n/<locale>/docusaurus-theme-classic/navbar.json` |
+| Book pages and sidebar | `scripts/generate_books.py` (subject, level and page text tables) |
+| Site-only strings (Books, feedback box) | `src/cbg/site.json` |
+| Search box (French) | `i18n/fr/code.json` |
+
+Each book's feedback thread is shared across the three languages.
+
+## Blog
+
+Posts live in `blog/` as `YYYY-MM-DD-<slug>.md`, served at `/blog/<slug>`, with
+RSS/Atom feeds, tags (`blog/tags.yml`), an archive and a comment thread under each
+post. Sign posts `authors: maomao` (`blog/authors.yml`) — never a personal name.
+Put a `<!-- truncate -->` line after the opening paragraph for the list page.
+
+To translate a post, add a file with the **same name** under
+`i18n/zh-CN/docusaurus-plugin-content-blog/` or `i18n/fr/docusaurus-plugin-content-blog/`;
+an untranslated post is shown in English. Translated tag names are in each of those
+folders' `tags.yml`. A post's comment thread is shared across the three languages.
 
 ## Comments (giscus)
 

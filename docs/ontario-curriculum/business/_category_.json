@@ -1,5 +1,6 @@
 {
   "label": "Business",
+  "key": "business",
   "position": 12,
   "collapsible": true,
   "collapsed": true,

@@ -1,0 +1,12 @@
+announcement:
+  label: 公告
+  permalink: /announcement
+  description: CatoBigato 的最新消息
+books:
+  label: 书籍
+  permalink: /books
+  description: 可打印的 PDF 书籍
+languages:
+  label: 语言
+  permalink: /languages
+  description: 网站的中文和法文版本

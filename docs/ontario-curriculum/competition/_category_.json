@@ -1,5 +1,6 @@
 {
   "label": "Competition",
+  "key": "competition",
   "position": 17,
   "collapsible": true,
   "collapsed": true,

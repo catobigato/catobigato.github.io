@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Rechercher",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Voir tous les résultats",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Aucun document trouvé",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Voir tous les résultats dans « {context} »",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Voir tous les résultats hors de « {context} »",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Résultats pour « {query} »",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Rechercher dans les livres",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Un document trouvé|{count} documents trouvés",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Aucun document trouvé",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Partout",
+    "description": "Search plugin (@easyops-cn/docusaurus-search-local) — no built-in French"
+  }
+}

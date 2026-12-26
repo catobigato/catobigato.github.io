@@ -154,17 +154,30 @@ body::before {
   transition: color 0.15s, background 0.15s;
 }
 .navbar__item.dropdown { padding: 0; }
-.navbar__items .navbar__link { display: inline-flex; align-items: center; line-height: 1.4; }
+/* Desktop only: on phones Docusaurus hides these items behind the hamburger,
+   and a display value here would override that and squeeze them into the bar. */
+@media (min-width: 997px) {
+  .navbar__items .navbar__link { display: inline-flex; align-items: center; line-height: 1.4; }
+}
 .navbar__items:not(.navbar__items--right) { gap: 2px; }
 .navbar__link:hover,
 .navbar__link--active { color: var(--ink); background: var(--rule-soft); }
 .navbar__link--active { color: var(--ink); }
 .dropdown > .navbar__link::after { border-width: 0.3em 0.3em 0; margin-left: 0.45em; opacity: 0.7; }
-/* Narrower desktops: the app's 11 modules + Books + search must still fit on
-   one line (Docusaurus only switches to the hamburger below 997px). */
+/* Narrower desktops: the app's 11 modules + Books + language + search must
+   still fit on one line in every language (Docusaurus only switches to the
+   hamburger below 997px). Link text and spacing scale with the viewport;
+   French labels are the longest, so they get a little tighter still. */
+.navbar__item.navbar__link,
+.navbar__item.dropdown > .navbar__link { font-size: clamp(12px, 0.92vw, 13.5px); padding: 6px clamp(4px, 0.55vw, 10px); }
+html[lang='fr'] .navbar__item.navbar__link,
+html[lang='fr'] .navbar__item.dropdown > .navbar__link { font-size: clamp(11.5px, 0.84vw, 13.5px); padding: 6px clamp(3px, 0.3vw, 8px); }
+html[lang='fr'] .navbar__items:not(.navbar__items--right) .dropdown > .navbar__link::after { display: none; }
+/* Language menu: just the 文A icon in the bar; the menu lists the languages. */
+html .navbar__items--right .navbar__item.dropdown > .navbar__link { font-size: 0; padding: 6px; }
+.navbar__items--right .dropdown > .navbar__link svg { margin: 0; }
+.navbar__items--right .dropdown > .navbar__link::after { display: none; }
 @media (max-width: 1400px) {
-  .navbar__item.navbar__link,
-  .navbar__item.dropdown > .navbar__link { font-size: 13px; padding: 6px 7px; }
   .navbar__brand.cbg-brand { margin-right: 8px; }
   .navbar__items--right .navbar__search-input,
   .navbar__items--right input[type='search'] { width: 2.4rem; }
@@ -173,9 +186,11 @@ body::before {
   .dropdown > .navbar__link::after { display: none; }
   .navbar__brand.cbg-brand > span:last-child { display: none; }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1050px) {
   .navbar__item.navbar__link,
-  .navbar__item.dropdown > .navbar__link { font-size: 12.5px; padding: 6px 5px; }
+  .navbar__item.dropdown > .navbar__link { font-size: 11.5px; padding: 6px 3px; }
+  html[lang='fr'] .navbar__item.navbar__link,
+  html[lang='fr'] .navbar__item.dropdown > .navbar__link { padding: 6px 2px; }
 }
 /* External-link glyphs: the app's nav shows none. */
 .navbar [class*='iconExternalLink'],

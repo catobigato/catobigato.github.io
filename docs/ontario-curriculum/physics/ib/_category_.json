@@ -1,5 +1,6 @@
 {
   "label": "IB",
+  "key": "physics/ib",
   "position": 3,
   "collapsible": true,
   "collapsed": true,

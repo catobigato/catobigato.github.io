@@ -1,0 +1,438 @@
+{
+  "sidebar.booksSidebar.category.arts": {
+    "message": "艺术",
+    "description": "The label for category 'Arts' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的艺术书籍。",
+    "description": "The generated-index page description for category 'Arts' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts/ap.link.generated-index.description": {
+    "message": "艺术 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts/french-immersion.link.generated-index.description": {
+    "message": "艺术 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.arts/ontario.link.generated-index.description": {
+    "message": "艺术 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology": {
+    "message": "生物",
+    "description": "The label for category 'Biology' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的生物书籍。",
+    "description": "The generated-index page description for category 'Biology' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology/ap.link.generated-index.description": {
+    "message": "生物 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology/ib": {
+    "message": "IB",
+    "description": "The label for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology/ib.link.generated-index.description": {
+    "message": "生物 —— IB。",
+    "description": "The generated-index page description for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.biology/ontario.link.generated-index.description": {
+    "message": "生物 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.business": {
+    "message": "商科",
+    "description": "The label for category 'Business' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.business.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的商科书籍。",
+    "description": "The generated-index page description for category 'Business' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry": {
+    "message": "化学",
+    "description": "The label for category 'Chemistry' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的化学书籍。",
+    "description": "The generated-index page description for category 'Chemistry' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry/ap.link.generated-index.description": {
+    "message": "化学 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry/ib": {
+    "message": "IB",
+    "description": "The label for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry/ib.link.generated-index.description": {
+    "message": "化学 —— IB。",
+    "description": "The generated-index page description for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.chemistry/ontario.link.generated-index.description": {
+    "message": "化学 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.competition": {
+    "message": "竞赛",
+    "description": "The label for category 'Competition' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.competition.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的竞赛书籍。",
+    "description": "The generated-index page description for category 'Competition' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.computer-science": {
+    "message": "计算机科学",
+    "description": "The label for category 'Computer Science' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.computer-science.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的计算机科学书籍。",
+    "description": "The generated-index page description for category 'Computer Science' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.computer-science/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.computer-science/ap.link.generated-index.description": {
+    "message": "计算机科学 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.computer-science/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.computer-science/ontario.link.generated-index.description": {
+    "message": "计算机科学 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english": {
+    "message": "英语",
+    "description": "The label for category 'English' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的英语书籍。",
+    "description": "The generated-index page description for category 'English' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english/ap.link.generated-index.description": {
+    "message": "英语 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english/french-immersion.link.generated-index.description": {
+    "message": "英语 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.english/ontario.link.generated-index.description": {
+    "message": "英语 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.guidance": {
+    "message": "指导与生涯规划",
+    "description": "The label for category 'Guidance' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.guidance.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的指导与生涯规划书籍。",
+    "description": "The generated-index page description for category 'Guidance' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history": {
+    "message": "历史",
+    "description": "The label for category 'History' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的历史书籍。",
+    "description": "The generated-index page description for category 'History' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history/ap.link.generated-index.description": {
+    "message": "历史 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history/french-immersion.link.generated-index.description": {
+    "message": "历史 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.history/ontario.link.generated-index.description": {
+    "message": "历史 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.interdisciplinary": {
+    "message": "跨学科",
+    "description": "The label for category 'Interdisciplinary' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.interdisciplinary.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的跨学科书籍。",
+    "description": "The generated-index page description for category 'Interdisciplinary' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages": {
+    "message": "世界语言",
+    "description": "The label for category 'World Languages' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的世界语言书籍。",
+    "description": "The generated-index page description for category 'World Languages' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages/ap.link.generated-index.description": {
+    "message": "世界语言 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages/french-immersion.link.generated-index.description": {
+    "message": "世界语言 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.languages/ontario.link.generated-index.description": {
+    "message": "世界语言 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math": {
+    "message": "数学",
+    "description": "The label for category 'Mathematics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的数学书籍。",
+    "description": "The generated-index page description for category 'Mathematics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/ap.link.generated-index.description": {
+    "message": "数学 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/foundations": {
+    "message": "基础",
+    "description": "The label for category 'Foundations' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/foundations.link.generated-index.description": {
+    "message": "数学 —— 基础。",
+    "description": "The generated-index page description for category 'Foundations' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/french-immersion.link.generated-index.description": {
+    "message": "数学 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/ib": {
+    "message": "IB",
+    "description": "The label for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/ib.link.generated-index.description": {
+    "message": "数学 —— IB。",
+    "description": "The generated-index page description for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.math/ontario.link.generated-index.description": {
+    "message": "数学 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.ontario-curriculum": {
+    "message": "安大略课程",
+    "description": "The label for category 'Ontario Curriculum' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physical-education": {
+    "message": "体育",
+    "description": "The label for category 'Physical Education' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physical-education.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的体育书籍。",
+    "description": "The generated-index page description for category 'Physical Education' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physical-education/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physical-education/french-immersion.link.generated-index.description": {
+    "message": "体育 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physical-education/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physical-education/ontario.link.generated-index.description": {
+    "message": "体育 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics": {
+    "message": "物理",
+    "description": "The label for category 'Physics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的物理书籍。",
+    "description": "The generated-index page description for category 'Physics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/ap.link.generated-index.description": {
+    "message": "物理 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/foundations": {
+    "message": "基础",
+    "description": "The label for category 'Foundations' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/foundations.link.generated-index.description": {
+    "message": "物理 —— 基础。",
+    "description": "The generated-index page description for category 'Foundations' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/ib": {
+    "message": "IB",
+    "description": "The label for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/ib.link.generated-index.description": {
+    "message": "物理 —— IB。",
+    "description": "The generated-index page description for category 'IB' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.physics/ontario.link.generated-index.description": {
+    "message": "物理 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science": {
+    "message": "科学",
+    "description": "The label for category 'Science' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的科学书籍。",
+    "description": "The generated-index page description for category 'Science' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science/ap.link.generated-index.description": {
+    "message": "科学 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science/french-immersion.link.generated-index.description": {
+    "message": "科学 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.science/ontario.link.generated-index.description": {
+    "message": "科学 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies": {
+    "message": "社会研究",
+    "description": "The label for category 'Social Studies' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的社会研究书籍。",
+    "description": "The generated-index page description for category 'Social Studies' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies/ap": {
+    "message": "AP",
+    "description": "The label for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies/ap.link.generated-index.description": {
+    "message": "社会研究 —— AP。",
+    "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies/french-immersion": {
+    "message": "法语沉浸",
+    "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies/french-immersion.link.generated-index.description": {
+    "message": "社会研究 —— 法语沉浸。",
+    "description": "The generated-index page description for category 'French Immersion' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies/ontario": {
+    "message": "安大略",
+    "description": "The label for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.social-studies/ontario.link.generated-index.description": {
+    "message": "社会研究 —— 安大略。",
+    "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.technology": {
+    "message": "技术",
+    "description": "The label for category 'Technology' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.technology.link.generated-index.description": {
+    "message": "CatoBigato 安大略课程书库中的技术书籍。",
+    "description": "The generated-index page description for category 'Technology' in sidebar 'booksSidebar'"
+  }
+}

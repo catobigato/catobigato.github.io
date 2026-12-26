@@ -1,5 +1,6 @@
 {
   "label": "Mathematics",
+  "key": "math",
   "position": 1,
   "collapsible": true,
   "collapsed": true,
