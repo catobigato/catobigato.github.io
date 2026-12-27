@@ -10,3 +10,7 @@ languages:
   label: 语言
   permalink: /languages
   description: 网站的中文和法文版本
+study-tips:
+  label: 学习方法
+  permalink: /study-tips
+  description: 用书和应用学习的方法
