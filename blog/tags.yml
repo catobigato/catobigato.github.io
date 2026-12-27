@@ -10,3 +10,7 @@ languages:
   label: Languages
   permalink: /languages
   description: Chinese and French editions of the site
+study-tips:
+  label: Study tips
+  permalink: /study-tips
+  description: Ways to study with the books and the app

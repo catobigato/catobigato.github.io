@@ -40,6 +40,24 @@ It wipes and rewrites `docs/ontario-curriculum/` and its Chinese and French
 copies under `i18n/`. Re-run it whenever the library changes, then rebuild. Do
 not hand-edit the generated pages.
 
+It also reads the app's course data (`--courses …/backend/app/data/curriculum/courses`)
+for each book's **What's inside** list (chapters and skills, linked into the app) and
+**For teachers and parents** section, renders each PDF's first page to
+`static/covers/<slug>.jpg` (needs PyMuPDF; a cover is only re-rendered when its PDF is
+newer) and writes `src/data/covers.json` for the cover cards on the subject and level
+pages. The guide at `/books/ontario-curriculum/teachers` comes from the `TEACHERS`
+table in the same script.
+
+**Corrections.** When a reported mistake is fixed in a new edition, add it to
+`data/fixes.json` and re-run the generator — the book page lists it under
+**Fixed in this edition**:
+
+```json
+{ "grade-10-math-mpm2d": [
+    { "date": "2027-01-10", "en": "Chapter 3, question 12: answer corrected.",
+      "zh": "第 3 章第 12 题：答案已更正。", "fr": "Chapitre 3, question 12 : réponse corrigée." } ] }
+```
+
 ## Languages
 
 English is served at `/`, Chinese at `/zh-CN/` and French at `/fr/`, chosen from
@@ -88,6 +106,20 @@ deletion and the matched word show in that run's summary under **Actions**. List
 
 Test a phrase locally: `node .github/scripts/moderate-comment.mjs --test "some text"`.
 Block a repeat offender in the org's Settings → Moderation → Blocked users.
+
+**Weekly digest.** `.github/workflows/feedback-digest.yml` runs every Monday and
+opens one issue (label `feedback-digest`) listing the week's comments grouped by book,
+as a checklist. No new comments, no issue. Run it by hand from Actions → Feedback
+digest, or preview locally:
+`GITHUB_TOKEN=$(gh auth token) node .github/scripts/feedback-digest.mjs --dry-run`.
+
+## Visit counts
+
+Page views and PDF downloads are counted with [GoatCounter](https://www.goatcounter.com)
+(no cookies, no personal data) — dashboard at https://catobigato.goatcounter.com. The
+site code is in `src/analytics.ts`; set it to `''` to switch counting off. The counting
+calls, and the `?lng=zh` / `?lng=fr` added to app links on the Chinese and French
+pages, live in `src/clientModules/site.ts`.
 
 ## Release
 

@@ -6,6 +6,7 @@ import tailwindPostcss from '@tailwindcss/postcss';
 import { NAV_TREE } from './src/cbg/navTree';
 import { translate } from './src/cbg/strings';
 import { APP } from './src/cbg/constants';
+import { GOATCOUNTER_ENDPOINT } from './src/analytics';
 import { rmSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -93,7 +94,22 @@ async function createConfig(): Promise<Config> {
       { tagName: 'link', attributes: { rel: 'apple-touch-icon', href: '/assets/catobi-128.png' } },
       // The site's author is always shown as "maomao" — never the owner's personal name.
       { tagName: 'meta', attributes: { name: 'author', content: 'maomao' } },
+      // Privacy-friendly visit counts (src/analytics.ts). Page views are sent by
+      // src/clientModules/site.ts on each route change, hence no_onload.
+      ...(GOATCOUNTER_ENDPOINT
+        ? [{
+            tagName: 'script',
+            attributes: {
+              async: 'true',
+              src: 'https://gc.zgo.at/count.js',
+              'data-goatcounter': GOATCOUNTER_ENDPOINT,
+              'data-goatcounter-settings': '{"no_onload": true}',
+            },
+          }]
+        : []),
     ],
+
+    clientModules: ['./src/clientModules/site.ts'],
 
     stylesheets: [
       {
@@ -168,13 +184,13 @@ async function createConfig(): Promise<Config> {
         },
       }),
       // static/ is copied into every locale's build, which would ship the 116 MB
-      // of PDFs three times. Book pages link to the one copy at /library/…, so
-      // drop the duplicates from the /zh-CN/ and /fr/ builds.
+      // of PDFs (and the covers) three times. Pages link to the one copy at
+      // /library/… and /covers/…, so drop the duplicates from /zh-CN/ and /fr/.
       () => ({
         name: 'single-copy-library',
         async postBuild({ outDir, i18n }) {
           if (i18n.currentLocale !== i18n.defaultLocale) {
-            rmSync(join(outDir, 'library'), { recursive: true, force: true });
+            for (const dir of ['library', 'covers']) rmSync(join(outDir, dir), { recursive: true, force: true });
           }
         },
       }),
