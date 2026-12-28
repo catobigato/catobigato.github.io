@@ -55,6 +55,19 @@ LEVEL_ORDER = [
 ]
 
 
+_GRADE_NUM = re.compile(r"grades?[- ](\d+)", re.I)
+
+
+def book_rank(b: dict) -> tuple:
+    """Grade order, not alphabetical ("Grade 2" before "Grade 10"): by the first grade number
+    in the title or slug, a single grade before a band that starts at it (Grade 1, Grades 1–3,
+    Grade 2, …); books with no grade (Pathways, AP, …) keep alphabetical order after them."""
+    text = f"{b.get('title', '')} {b.get('slug', '')}"
+    m = _GRADE_NUM.search(text)
+    band = bool(re.search(r"grades", text, re.I))
+    return (0, int(m.group(1)), band, b["title"].lower()) if m else (1, 0, False, b["title"].lower())
+
+
 def slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
     return s or "item"
@@ -527,7 +540,7 @@ def main() -> None:
                           {l: TEXT[l]["level_desc"].format(s=subject_name(subject, l, subject_labels),
                                                            l=level_name(level, l)) for l in labels})
             for b_pos, book in enumerate(
-                sorted(tree[subject][level], key=lambda x: x["title"].lower()), start=1
+                sorted(tree[subject][level], key=book_rank), start=1
             ):
                 course = load_course(book, args.courses)
                 cover, pages = cover_and_pages(book)
