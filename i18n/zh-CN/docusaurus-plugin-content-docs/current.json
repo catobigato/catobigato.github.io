@@ -263,14 +263,6 @@
     "message": "数学 —— AP。",
     "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
   },
-  "sidebar.booksSidebar.category.math/foundations": {
-    "message": "基础",
-    "description": "The label for category 'Foundations' in sidebar 'booksSidebar'"
-  },
-  "sidebar.booksSidebar.category.math/foundations.link.generated-index.description": {
-    "message": "数学 —— 基础。",
-    "description": "The generated-index page description for category 'Foundations' in sidebar 'booksSidebar'"
-  },
   "sidebar.booksSidebar.category.math/french-immersion": {
     "message": "法语沉浸",
     "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"

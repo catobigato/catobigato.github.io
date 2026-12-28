@@ -263,14 +263,6 @@
     "message": "Mathématiques — niveau AP.",
     "description": "The generated-index page description for category 'AP' in sidebar 'booksSidebar'"
   },
-  "sidebar.booksSidebar.category.math/foundations": {
-    "message": "Fondements",
-    "description": "The label for category 'Foundations' in sidebar 'booksSidebar'"
-  },
-  "sidebar.booksSidebar.category.math/foundations.link.generated-index.description": {
-    "message": "Mathématiques — niveau Fondements.",
-    "description": "The generated-index page description for category 'Foundations' in sidebar 'booksSidebar'"
-  },
   "sidebar.booksSidebar.category.math/french-immersion": {
     "message": "Immersion française",
     "description": "The label for category 'French Immersion' in sidebar 'booksSidebar'"
