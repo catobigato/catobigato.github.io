@@ -1,0 +1,12 @@
+{
+  "label": "Inequalities",
+  "key": "special-topics/math/inequalities",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics \u203a Inequalities \u2014 Special Topics.",
+    "slug": "/special-topics/math/inequalities"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Calculus",
+  "key": "special-topics/math/calculus",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics \u203a Calculus \u2014 Special Topics.",
+    "slug": "/special-topics/math/calculus"
+  }
+}

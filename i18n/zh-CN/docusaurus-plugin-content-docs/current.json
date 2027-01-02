@@ -435,6 +435,54 @@
     "message": "Mathematics — Special Topics.",
     "description": "The generated-index page description for category 'Mathematics' in sidebar 'booksSidebar'"
   },
+  "sidebar.booksSidebar.category.special-topics/math/calculus": {
+    "message": "Calculus",
+    "description": "The label for category 'Calculus' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/calculus.link.generated-index.description": {
+    "message": "Mathematics › Calculus — Special Topics.",
+    "description": "The generated-index page description for category 'Calculus' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/conic-sections": {
+    "message": "Conic Sections",
+    "description": "The label for category 'Conic Sections' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/conic-sections.link.generated-index.description": {
+    "message": "Mathematics › Conic Sections — Special Topics.",
+    "description": "The generated-index page description for category 'Conic Sections' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/counting": {
+    "message": "Counting and the Binomial Theorem",
+    "description": "The label for category 'Counting and the Binomial Theorem' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/counting.link.generated-index.description": {
+    "message": "Mathematics › Counting and the Binomial Theorem — Special Topics.",
+    "description": "The generated-index page description for category 'Counting and the Binomial Theorem' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/functions": {
+    "message": "Functions and Problem Solving",
+    "description": "The label for category 'Functions and Problem Solving' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/functions.link.generated-index.description": {
+    "message": "Mathematics › Functions and Problem Solving — Special Topics.",
+    "description": "The generated-index page description for category 'Functions and Problem Solving' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/inequalities": {
+    "message": "Inequalities",
+    "description": "The label for category 'Inequalities' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/inequalities.link.generated-index.description": {
+    "message": "Mathematics › Inequalities — Special Topics.",
+    "description": "The generated-index page description for category 'Inequalities' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/sequences": {
+    "message": "Sequences and Series",
+    "description": "The label for category 'Sequences and Series' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/sequences.link.generated-index.description": {
+    "message": "Mathematics › Sequences and Series — Special Topics.",
+    "description": "The generated-index page description for category 'Sequences and Series' in sidebar 'booksSidebar'"
+  },
   "sidebar.booksSidebar.category.special-topics/math/trigonometry": {
     "message": "Trigonometry",
     "description": "The label for category 'Trigonometry' in sidebar 'booksSidebar'"
