@@ -28,6 +28,11 @@ DEFAULT_CATALOG = Path(
     "/home/whereq/git/catobigato.com/frontend/public/library/catalog.json"
 )
 OUT_ROOT = REPO / "docs" / "ontario-curriculum"
+# Special Topics: focused courses outside any grade or board programme, filed by sub-category
+# ("math/trigonometry") under their own root: Special Topics → Subject → Topic → Book.
+# English only (decision 2027-01-02); the translated trees get the same English pages.
+SPECIAL = "Special Topics"
+SPECIAL_ROOT = REPO / "docs" / "special-topics"
 # The app's course data (chapters, strands, skills) — the books are generated
 # from it, so a book's contents and practice links come from the same source.
 DEFAULT_COURSES = Path(DEFAULT_CATALOG).parents[3] / "backend" / "app" / "data" / "curriculum" / "courses"
@@ -474,7 +479,8 @@ def main() -> None:
     catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
     fixes = json.loads(FIXES.read_text(encoding="utf-8")) if FIXES.exists() else {}
     covers: dict[str, str] = {}
-    books = catalog["books"]
+    special_books = [b for b in catalog["books"] if b["level"] == SPECIAL]
+    books = [b for b in catalog["books"] if b["level"] != SPECIAL]
     subject_labels = {s["key"]: s["label"] for s in catalog.get("subjects", [])}
 
     # Fresh start (English tree + every translated tree).
@@ -553,13 +559,60 @@ def main() -> None:
                           _book_page(book, subject_name(subject, lang, subject_labels), b_pos, lang, extra))
                 n_pages += 1
 
+    n_pages += _special_topics(special_books, subject_labels, args.courses, covers, add_label, labels)
+
     for loc, lang in LOCALES.items():
         out = REPO / "i18n" / loc / "docusaurus-plugin-content-docs" / "current.json"
         write(out, json.dumps(dict(sorted(labels[lang].items())), ensure_ascii=False, indent=2) + "\n")
 
     write(COVER_MAP, json.dumps(dict(sorted(covers.items())), indent=2) + "\n")
     print(f"Generated {n_pages} book pages x {len(roots)} languages across {len(tree)} subjects "
+          f"(+ {len(special_books)} Special Topics) "
           f"({len(covers)} covers)")
+
+
+def _special_topics(books: list[dict], subject_labels: dict[str, str], courses: Path, covers: dict,
+                    add_label, labels: dict) -> int:
+    """docs/special-topics/<subject>/<topic>/<book>.mdx, the same tree in every language (English)."""
+    roots = [SPECIAL_ROOT] + [i18n_docs_dir(loc) / SPECIAL_ROOT.name for loc in LOCALES]
+    for root in roots:
+        if root.exists():
+            shutil.rmtree(root)
+    if not books:
+        return 0
+    en = lambda s: {l: s for l in labels}  # noqa: E731 — English labels in every language
+    category(SPECIAL_ROOT, SPECIAL, 2, key="special-topics", collapsed=False,
+             description="Focused courses on one topic, outside any grade or curriculum programme.")
+    add_label("special-topics", SPECIAL, en(SPECIAL),
+              en("Focused courses on one topic, outside any grade or curriculum programme."))
+    tree: dict[str, dict[str, list[dict]]] = {}
+    for b in books:
+        subject, _, topic = b["category"].partition("/")
+        tree.setdefault(subject, {}).setdefault(topic, []).append(b)
+    n = 0
+    for s_pos, subject in enumerate(sorted(tree, key=lambda x: (SUBJECT_ORDER.index(x) if x in SUBJECT_ORDER else 999, x)), 1):
+        subj = subject_name(subject, "en", subject_labels)
+        category(SPECIAL_ROOT / subject, subj, s_pos, key=f"special-topics/{subject}",
+                 description=f"{subj} — Special Topics.")
+        add_label(f"special-topics/{subject}", subj, en(subj), en(f"{subj} — Special Topics."))
+        for t_pos, topic in enumerate(sorted(tree[subject]), 1):
+            items = tree[subject][topic]
+            name = items[0].get("category_name") or topic.replace("-", " ").title()
+            rel = Path(subject) / topic
+            category(SPECIAL_ROOT / rel, name, t_pos, key=f"special-topics/{subject}/{topic}",
+                     description=f"{subj} › {name} — Special Topics.")
+            add_label(f"special-topics/{subject}/{topic}", name, en(name), en(f"{subj} › {name} — Special Topics."))
+            for b_pos, book in enumerate(sorted(items, key=book_rank), 1):
+                course = load_course(book, courses)
+                cover, pages = cover_and_pages(book)
+                if cover:
+                    covers[f"/books/{SPECIAL_ROOT.name}/{rel.as_posix()}/{book['slug']}"] = cover
+                extra = {"course": course, "cover": cover, "pages": pages, "code": None, "fixes": []}
+                page = _book_page(book, subj, b_pos, "en", extra)
+                for root in roots:
+                    write(root / rel / f"{book['slug']}.mdx", page)
+                n += 1
+    return n
 
 
 def _landing(books: list[dict], subject_labels: dict[str, str], lang: str) -> str:
@@ -689,7 +742,8 @@ def _book_page(book: dict, subject_label: str, position: int, lang: str = "en",
                   f'width="184" height="238" />\n' if cover else "")
     image_fm = f"image: {SITE}{cover}\n" if cover else ""
 
-    desc = T["desc"].format(t=title, l=level)
+    desc = (f"{title} — a Special Topics PDF book from the CatoBigato library."
+            if book["level"] == SPECIAL else T["desc"].format(t=title, l=level))
     original = f"\n{T['original']}\n" if T["original"] else ""
 
     # --- What's inside (chapters → app, skills → section) -------------------
