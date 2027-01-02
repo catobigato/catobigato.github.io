@@ -45,6 +45,7 @@ ONTARIO_CODE = re.compile(r"\b([A-Z]{3}[1-4][A-Z])\b")  # MPM2D, MTH1W, MHF4U �
 
 # The public learning app. Book PDFs/readers and interactive courses live here.
 APP = "https://www.catobigato.com"
+SKILL_LABEL = re.compile(r"^(Q\d+)\s*·\s*(.+)$")   # "Q1 · How is …" → label + question
 
 # Preferred subject order in the sidebar (anything else is appended alphabetically).
 SUBJECT_ORDER = [
@@ -771,12 +772,15 @@ def _book_page(book: dict, subject_label: str, position: int, lang: str = "en",
             strand = f" — *{mdx(ch['strand'])}*" if show else ""
             lines.append(f"{ch.get('num', len(lines) + 1)}. **[{mdx(ch['title'])}]({ch_url})**{strand}")
             sk = skills_by_ch.get(ch["id"]) or []
-            if sk:
-                links = ", ".join(
-                    f"[{mdx(t['title'])}]({ch_url}{'#' + t['section_id'] if t.get('section_id') else ''})"
-                    for t in sk)
-                lines.append(f"   <br/>{T['skills']}: {links}")
-        inside = f"\n{T['inside_hint']}\n\n" + "\n".join(lines) + "\n"
+            # one skill per line (a nested list laid out in columns by .book-inside), so long
+            # question-style skills ("Q1 · How is …") read as a list, not one run-on sentence
+            for t in sk:
+                href = f"{ch_url}{'#' + t['section_id'] if t.get('section_id') else ''}"
+                m = SKILL_LABEL.match(str(t["title"]))
+                text = f"**{m[1]}** · {mdx(m[2])}" if m else mdx(t["title"])
+                lines.append(f"   - [{text}]({href})")
+        inside = (f"\n{T['inside_hint']}\n\n<div className=\"book-inside\">\n\n" + "\n".join(lines)
+                  + "\n\n</div>\n")
 
     # --- For teachers and parents -----------------------------------------
     teach = []

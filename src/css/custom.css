@@ -276,3 +276,11 @@ html .navbar__items--right .navbar__item.dropdown > .navbar__link { font-size: 0
 
 /* Code shows exactly what to type: no font ligatures (a "<=" must not turn into "≤"). */
 code, pre, kbd { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+
+/* Book pages — "What's inside": each chapter's skills one per line, in columns when there is room */
+.book-inside > ol > li { margin-bottom: 0.9rem; }
+.book-inside > ol > li > ul { list-style: none; padding-left: 0; margin: 0.35rem 0 0; columns: 2 24rem; column-gap: 2rem;
+  font-size: 0.93em; }
+.book-inside > ol > li > ul > li { break-inside: avoid; margin: 0 0 0.3rem; padding-left: 0.9rem; position: relative; line-height: 1.45; }
+.book-inside > ol > li > ul > li::before { content: '›'; position: absolute; left: 0; color: var(--ink-muted, #9a8f80); }
+.book-inside > ol > li > ul > li strong { font-variant-numeric: tabular-nums; }
