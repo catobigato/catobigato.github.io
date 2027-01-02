@@ -1,0 +1,12 @@
+{
+  "label": "Sequences and Series",
+  "key": "special-topics/math/sequences",
+  "position": 6,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics \u203a Sequences and Series \u2014 Special Topics.",
+    "slug": "/special-topics/math/sequences"
+  }
+}

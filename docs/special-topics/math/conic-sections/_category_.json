@@ -1,0 +1,12 @@
+{
+  "label": "Conic Sections",
+  "key": "special-topics/math/conic-sections",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics \u203a Conic Sections \u2014 Special Topics.",
+    "slug": "/special-topics/math/conic-sections"
+  }
+}
