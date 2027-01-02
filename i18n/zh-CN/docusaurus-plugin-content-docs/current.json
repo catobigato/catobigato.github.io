@@ -419,6 +419,30 @@
     "message": "社会研究 —— 安大略。",
     "description": "The generated-index page description for category 'Ontario' in sidebar 'booksSidebar'"
   },
+  "sidebar.booksSidebar.category.special-topics": {
+    "message": "Special Topics",
+    "description": "The label for category 'Special Topics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics.link.generated-index.description": {
+    "message": "Focused courses on one topic, outside any grade or curriculum programme.",
+    "description": "The generated-index page description for category 'Special Topics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math": {
+    "message": "Mathematics",
+    "description": "The label for category 'Mathematics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math.link.generated-index.description": {
+    "message": "Mathematics — Special Topics.",
+    "description": "The generated-index page description for category 'Mathematics' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/trigonometry": {
+    "message": "Trigonometry",
+    "description": "The label for category 'Trigonometry' in sidebar 'booksSidebar'"
+  },
+  "sidebar.booksSidebar.category.special-topics/math/trigonometry.link.generated-index.description": {
+    "message": "Mathematics › Trigonometry — Special Topics.",
+    "description": "The generated-index page description for category 'Trigonometry' in sidebar 'booksSidebar'"
+  },
   "sidebar.booksSidebar.category.technology": {
     "message": "技术",
     "description": "The label for category 'Technology' in sidebar 'booksSidebar'"

@@ -1,0 +1,12 @@
+{
+  "label": "Special Topics",
+  "key": "special-topics",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Focused courses on one topic, outside any grade or curriculum programme.",
+    "slug": "/special-topics"
+  }
+}

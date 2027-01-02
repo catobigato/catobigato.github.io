@@ -1,0 +1,12 @@
+{
+  "label": "Trigonometry",
+  "key": "special-topics/math/trigonometry",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Mathematics \u203a Trigonometry \u2014 Special Topics.",
+    "slug": "/special-topics/math/trigonometry"
+  }
+}

@@ -8,7 +8,7 @@ description: "Livres PDF imprimables pour le curriculum de l'Ontario de la mater
 # Curriculum de l'Ontario
 
 Des éditions PDF imprimables, de qualité livre, de chaque cours de la bibliothèque
-d'apprentissage **CatoBigato** — **158 livres** dans **17 matières**, aux niveaux
+d'apprentissage **CatoBigato** — **161 livres** dans **17 matières**, aux niveaux
 AP, Concours, Fondements, Immersion française, IB, Ontario.
 
 Chaque page de livre propose :

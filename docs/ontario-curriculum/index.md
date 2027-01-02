@@ -8,7 +8,7 @@ description: "Printable PDF books for the Ontario K–12 curriculum, from CatoBi
 # Ontario Curriculum
 
 Printable, book-quality PDF editions of every course in the **CatoBigato**
-learning library — **158 books** across **17 subjects** and
+learning library — **161 books** across **17 subjects** and
 levels including AP, Competition, Foundations, French Immersion, IB, Ontario.
 
 Each book page links to:
